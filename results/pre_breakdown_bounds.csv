@@ -1,0 +1,10 @@
+policy,measure,runs,ever_zero,ever_one,ever_near_zero,ever_near_one
+Concessions,protest,300,0,0,7,1
+Concessions,stability,300,0,0,0,0
+Concessions,cohesion,300,0,0,0,0
+Repression,protest,300,0,0,8,1
+Repression,stability,300,0,0,0,0
+Repression,cohesion,300,0,0,0,0
+Status quo,protest,300,0,0,0,1
+Status quo,stability,300,0,0,0,0
+Status quo,cohesion,300,0,0,0,0

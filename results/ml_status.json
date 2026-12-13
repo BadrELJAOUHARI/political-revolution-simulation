@@ -1,0 +1,32 @@
+{
+  "mobilized": {
+    "train_runs": 675,
+    "test_runs": 225,
+    "train_events": 149,
+    "test_events": 55,
+    "train_class_configurations": [
+      183,
+      62
+    ],
+    "test_class_configurations": [
+      59,
+      23
+    ],
+    "status": "Evaluated"
+  },
+  "collapsed": {
+    "train_runs": 675,
+    "test_runs": 225,
+    "train_events": 219,
+    "test_events": 93,
+    "train_class_configurations": [
+      181,
+      106
+    ],
+    "test_class_configurations": [
+      59,
+      43
+    ],
+    "status": "Evaluated"
+  }
+}

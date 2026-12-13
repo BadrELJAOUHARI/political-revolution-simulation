@@ -1,0 +1,6 @@
+* text=auto
+# Keep the release cache fingerprints valid across platforms.
+simulation.py -text
+experiments.py -text
+sensitivity.py -text
+METHODOLOGY.md -text

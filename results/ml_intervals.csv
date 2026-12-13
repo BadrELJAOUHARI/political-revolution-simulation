@@ -1,0 +1,25 @@
+outcome,model,metric,low,high,valid_draws
+mobilized,Training prevalence,roc_auc,0.5,0.5,500
+mobilized,Training prevalence,average_precision,0.14666666666666667,0.3333333333333333,500
+mobilized,Training prevalence,brier,0.13064252400548698,0.23489931412894374,500
+mobilized,Training prevalence,log_loss,0.4344101977976834,0.6698631137322368,500
+mobilized,Logistic regression,roc_auc,0.9980079851237886,1.0,500
+mobilized,Logistic regression,average_precision,0.9921981292517006,1.0000000000000002,500
+mobilized,Logistic regression,brier,0.01001660432014412,0.029629029895651804,500
+mobilized,Logistic regression,log_loss,0.043196864927152016,0.10482610406514206,500
+mobilized,XGBoost,roc_auc,0.9668947842295496,0.9969307256813299,500
+mobilized,XGBoost,average_precision,0.8996085594869286,0.9915525234526548,500
+mobilized,XGBoost,brier,0.028180991811677814,0.06835483945906161,500
+mobilized,XGBoost,log_loss,0.11195173654705286,0.2141885247081518,500
+collapsed,Training prevalence,roc_auc,0.5,0.5,500
+collapsed,Training prevalence,average_precision,0.3244444444444444,0.5045555555555555,500
+collapsed,Training prevalence,brier,0.2191802469135802,0.28241925925925926,500
+collapsed,Training prevalence,log_loss,0.6301742761045689,0.7622715616812655,500
+collapsed,Logistic regression,roc_auc,0.9717585842103488,0.9943909533940967,500
+collapsed,Logistic regression,average_precision,0.9625527681786265,0.9936487371701881,500
+collapsed,Logistic regression,brier,0.03475523801585022,0.07244977531891145,500
+collapsed,Logistic regression,log_loss,0.1152054373828694,0.22739974051675796,500
+collapsed,XGBoost,roc_auc,0.9424203450226,0.9847497332686952,500
+collapsed,XGBoost,average_precision,0.9175456277934526,0.9824451828816557,500
+collapsed,XGBoost,brier,0.06452768500894308,0.10796530861407518,500
+collapsed,XGBoost,log_loss,0.22601952254772187,0.33774028792977334,500

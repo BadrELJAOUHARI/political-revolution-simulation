@@ -1,0 +1,1351 @@
+outcome,model,configuration_id,policy,observed,probability
+mobilized,Training prevalence,2,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,2,Repression,0,0.22074074074074074
+mobilized,Training prevalence,2,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,13,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,13,Repression,0,0.22074074074074074
+mobilized,Training prevalence,13,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,15,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,15,Repression,0,0.22074074074074074
+mobilized,Training prevalence,15,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,17,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,17,Repression,0,0.22074074074074074
+mobilized,Training prevalence,17,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,18,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,18,Repression,0,0.22074074074074074
+mobilized,Training prevalence,18,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,22,Concessions,1,0.22074074074074074
+mobilized,Training prevalence,22,Repression,1,0.22074074074074074
+mobilized,Training prevalence,22,Status quo,1,0.22074074074074074
+mobilized,Training prevalence,23,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,23,Repression,0,0.22074074074074074
+mobilized,Training prevalence,23,Status quo,1,0.22074074074074074
+mobilized,Training prevalence,29,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,29,Repression,0,0.22074074074074074
+mobilized,Training prevalence,29,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,31,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,31,Repression,0,0.22074074074074074
+mobilized,Training prevalence,31,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,33,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,33,Repression,0,0.22074074074074074
+mobilized,Training prevalence,33,Status quo,1,0.22074074074074074
+mobilized,Training prevalence,37,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,37,Repression,0,0.22074074074074074
+mobilized,Training prevalence,37,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,42,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,42,Repression,0,0.22074074074074074
+mobilized,Training prevalence,42,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,46,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,46,Repression,0,0.22074074074074074
+mobilized,Training prevalence,46,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,48,Concessions,1,0.22074074074074074
+mobilized,Training prevalence,48,Repression,1,0.22074074074074074
+mobilized,Training prevalence,48,Status quo,1,0.22074074074074074
+mobilized,Training prevalence,49,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,49,Repression,0,0.22074074074074074
+mobilized,Training prevalence,49,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,54,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,54,Repression,0,0.22074074074074074
+mobilized,Training prevalence,54,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,56,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,56,Repression,0,0.22074074074074074
+mobilized,Training prevalence,56,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,59,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,59,Repression,0,0.22074074074074074
+mobilized,Training prevalence,59,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,62,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,62,Repression,0,0.22074074074074074
+mobilized,Training prevalence,62,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,64,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,64,Repression,0,0.22074074074074074
+mobilized,Training prevalence,64,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,73,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,73,Repression,0,0.22074074074074074
+mobilized,Training prevalence,73,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,75,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,75,Repression,0,0.22074074074074074
+mobilized,Training prevalence,75,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,76,Concessions,1,0.22074074074074074
+mobilized,Training prevalence,76,Repression,1,0.22074074074074074
+mobilized,Training prevalence,76,Status quo,1,0.22074074074074074
+mobilized,Training prevalence,80,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,80,Repression,0,0.22074074074074074
+mobilized,Training prevalence,80,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,84,Concessions,1,0.22074074074074074
+mobilized,Training prevalence,84,Repression,1,0.22074074074074074
+mobilized,Training prevalence,84,Status quo,1,0.22074074074074074
+mobilized,Training prevalence,89,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,89,Repression,0,0.22074074074074074
+mobilized,Training prevalence,89,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,90,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,90,Repression,0,0.22074074074074074
+mobilized,Training prevalence,90,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,91,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,91,Repression,0,0.22074074074074074
+mobilized,Training prevalence,91,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,93,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,93,Repression,0,0.22074074074074074
+mobilized,Training prevalence,93,Status quo,1,0.22074074074074074
+mobilized,Training prevalence,96,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,96,Repression,0,0.22074074074074074
+mobilized,Training prevalence,96,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,104,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,104,Repression,0,0.22074074074074074
+mobilized,Training prevalence,104,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,105,Concessions,1,0.22074074074074074
+mobilized,Training prevalence,105,Repression,1,0.22074074074074074
+mobilized,Training prevalence,105,Status quo,1,0.22074074074074074
+mobilized,Training prevalence,110,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,110,Repression,0,0.22074074074074074
+mobilized,Training prevalence,110,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,112,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,112,Repression,0,0.22074074074074074
+mobilized,Training prevalence,112,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,115,Concessions,1,0.22074074074074074
+mobilized,Training prevalence,115,Repression,1,0.22074074074074074
+mobilized,Training prevalence,115,Status quo,1,0.22074074074074074
+mobilized,Training prevalence,116,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,116,Repression,0,0.22074074074074074
+mobilized,Training prevalence,116,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,118,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,118,Repression,0,0.22074074074074074
+mobilized,Training prevalence,118,Status quo,1,0.22074074074074074
+mobilized,Training prevalence,132,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,132,Repression,0,0.22074074074074074
+mobilized,Training prevalence,132,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,133,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,133,Repression,0,0.22074074074074074
+mobilized,Training prevalence,133,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,140,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,140,Repression,0,0.22074074074074074
+mobilized,Training prevalence,140,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,143,Concessions,1,0.22074074074074074
+mobilized,Training prevalence,143,Repression,1,0.22074074074074074
+mobilized,Training prevalence,143,Status quo,1,0.22074074074074074
+mobilized,Training prevalence,145,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,145,Repression,0,0.22074074074074074
+mobilized,Training prevalence,145,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,148,Concessions,1,0.22074074074074074
+mobilized,Training prevalence,148,Repression,1,0.22074074074074074
+mobilized,Training prevalence,148,Status quo,1,0.22074074074074074
+mobilized,Training prevalence,149,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,149,Repression,0,0.22074074074074074
+mobilized,Training prevalence,149,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,154,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,154,Repression,0,0.22074074074074074
+mobilized,Training prevalence,154,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,167,Concessions,1,0.22074074074074074
+mobilized,Training prevalence,167,Repression,1,0.22074074074074074
+mobilized,Training prevalence,167,Status quo,1,0.22074074074074074
+mobilized,Training prevalence,174,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,174,Repression,0,0.22074074074074074
+mobilized,Training prevalence,174,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,181,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,181,Repression,0,0.22074074074074074
+mobilized,Training prevalence,181,Status quo,1,0.22074074074074074
+mobilized,Training prevalence,183,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,183,Repression,0,0.22074074074074074
+mobilized,Training prevalence,183,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,187,Concessions,1,0.22074074074074074
+mobilized,Training prevalence,187,Repression,1,0.22074074074074074
+mobilized,Training prevalence,187,Status quo,1,0.22074074074074074
+mobilized,Training prevalence,192,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,192,Repression,0,0.22074074074074074
+mobilized,Training prevalence,192,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,196,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,196,Repression,0,0.22074074074074074
+mobilized,Training prevalence,196,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,217,Concessions,1,0.22074074074074074
+mobilized,Training prevalence,217,Repression,1,0.22074074074074074
+mobilized,Training prevalence,217,Status quo,1,0.22074074074074074
+mobilized,Training prevalence,220,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,220,Repression,0,0.22074074074074074
+mobilized,Training prevalence,220,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,226,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,226,Repression,0,0.22074074074074074
+mobilized,Training prevalence,226,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,227,Concessions,1,0.22074074074074074
+mobilized,Training prevalence,227,Repression,1,0.22074074074074074
+mobilized,Training prevalence,227,Status quo,1,0.22074074074074074
+mobilized,Training prevalence,230,Concessions,1,0.22074074074074074
+mobilized,Training prevalence,230,Repression,1,0.22074074074074074
+mobilized,Training prevalence,230,Status quo,1,0.22074074074074074
+mobilized,Training prevalence,235,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,235,Repression,0,0.22074074074074074
+mobilized,Training prevalence,235,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,236,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,236,Repression,0,0.22074074074074074
+mobilized,Training prevalence,236,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,237,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,237,Repression,0,0.22074074074074074
+mobilized,Training prevalence,237,Status quo,1,0.22074074074074074
+mobilized,Training prevalence,238,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,238,Repression,0,0.22074074074074074
+mobilized,Training prevalence,238,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,247,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,247,Repression,0,0.22074074074074074
+mobilized,Training prevalence,247,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,248,Concessions,1,0.22074074074074074
+mobilized,Training prevalence,248,Repression,1,0.22074074074074074
+mobilized,Training prevalence,248,Status quo,1,0.22074074074074074
+mobilized,Training prevalence,249,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,249,Repression,0,0.22074074074074074
+mobilized,Training prevalence,249,Status quo,1,0.22074074074074074
+mobilized,Training prevalence,252,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,252,Repression,0,0.22074074074074074
+mobilized,Training prevalence,252,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,256,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,256,Repression,0,0.22074074074074074
+mobilized,Training prevalence,256,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,260,Concessions,1,0.22074074074074074
+mobilized,Training prevalence,260,Repression,1,0.22074074074074074
+mobilized,Training prevalence,260,Status quo,1,0.22074074074074074
+mobilized,Training prevalence,267,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,267,Repression,0,0.22074074074074074
+mobilized,Training prevalence,267,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,268,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,268,Repression,0,0.22074074074074074
+mobilized,Training prevalence,268,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,270,Concessions,1,0.22074074074074074
+mobilized,Training prevalence,270,Repression,1,0.22074074074074074
+mobilized,Training prevalence,270,Status quo,1,0.22074074074074074
+mobilized,Training prevalence,272,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,272,Repression,0,0.22074074074074074
+mobilized,Training prevalence,272,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,277,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,277,Repression,0,0.22074074074074074
+mobilized,Training prevalence,277,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,284,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,284,Repression,0,0.22074074074074074
+mobilized,Training prevalence,284,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,286,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,286,Repression,0,0.22074074074074074
+mobilized,Training prevalence,286,Status quo,0,0.22074074074074074
+mobilized,Training prevalence,289,Concessions,0,0.22074074074074074
+mobilized,Training prevalence,289,Repression,0,0.22074074074074074
+mobilized,Training prevalence,289,Status quo,0,0.22074074074074074
+mobilized,Logistic regression,2,Concessions,0,0.00024315493658202934
+mobilized,Logistic regression,2,Repression,0,0.0001679073593775697
+mobilized,Logistic regression,2,Status quo,0,0.00158655908765001
+mobilized,Logistic regression,13,Concessions,0,0.0015092285051008833
+mobilized,Logistic regression,13,Repression,0,0.001042585961029849
+mobilized,Logistic regression,13,Status quo,0,0.009779128371802065
+mobilized,Logistic regression,15,Concessions,0,7.366126869793358e-06
+mobilized,Logistic regression,15,Repression,0,5.0862082618882164e-06
+mobilized,Logistic regression,15,Status quo,0,4.8125872884144235e-05
+mobilized,Logistic regression,17,Concessions,0,0.0005517165711231378
+mobilized,Logistic regression,17,Repression,0,0.00038101682277579896
+mobilized,Logistic regression,17,Status quo,0,0.0035937616274993147
+mobilized,Logistic regression,18,Concessions,0,0.12994063414368748
+mobilized,Logistic regression,18,Repression,0,0.09348170464550307
+mobilized,Logistic regression,18,Status quo,0,0.49387152927135225
+mobilized,Logistic regression,22,Concessions,1,0.9893620484726079
+mobilized,Logistic regression,22,Repression,1,0.9846666157296751
+mobilized,Logistic regression,22,Status quo,1,0.9983570229001598
+mobilized,Logistic regression,23,Concessions,0,0.5520126431873257
+mobilized,Logistic regression,23,Repression,0,0.4596986762767681
+mobilized,Logistic regression,23,Status quo,1,0.8895128363000007
+mobilized,Logistic regression,29,Concessions,0,0.060754291695019086
+mobilized,Logistic regression,29,Repression,0,0.04275385904760936
+mobilized,Logistic regression,29,Status quo,0,0.2970739199039223
+mobilized,Logistic regression,31,Concessions,0,0.010725879844097144
+mobilized,Logistic regression,31,Repression,0,0.007430722831156227
+mobilized,Logistic regression,31,Status quo,0,0.06615294179378932
+mobilized,Logistic regression,33,Concessions,0,0.600605431049502
+mobilized,Logistic regression,33,Repression,0,0.5094055573709008
+mobilized,Logistic regression,33,Status quo,1,0.9076234997655784
+mobilized,Logistic regression,37,Concessions,0,2.1434229563441994e-06
+mobilized,Logistic regression,37,Repression,0,1.4800013791474858e-06
+mobilized,Logistic regression,37,Status quo,0,1.4004249960567998e-05
+mobilized,Logistic regression,42,Concessions,0,3.214915934492256e-05
+mobilized,Logistic regression,42,Repression,0,2.219871814229208e-05
+mobilized,Logistic regression,42,Status quo,0,0.000210014602717896
+mobilized,Logistic regression,46,Concessions,0,6.443331625602892e-06
+mobilized,Logistic regression,46,Repression,0,4.4490296959509985e-06
+mobilized,Logistic regression,46,Status quo,0,4.209709493889373e-05
+mobilized,Logistic regression,48,Concessions,1,0.9936932641961964
+mobilized,Logistic regression,48,Repression,1,0.9908919659540628
+mobilized,Logistic regression,48,Status quo,1,0.999029549252055
+mobilized,Logistic regression,49,Concessions,0,0.00040791931917814113
+mobilized,Logistic regression,49,Repression,0,0.0002816975466536598
+mobilized,Logistic regression,49,Status quo,0,0.0026592071959235966
+mobilized,Logistic regression,54,Concessions,0,0.0005464276548874318
+mobilized,Logistic regression,54,Repression,0,0.0003773636663476169
+mobilized,Logistic regression,54,Status quo,0,0.003559414635323965
+mobilized,Logistic regression,56,Concessions,0,4.341313181920873e-05
+mobilized,Logistic regression,56,Repression,0,2.9976498810064172e-05
+mobilized,Logistic regression,56,Status quo,0,0.00028357890710066784
+mobilized,Logistic regression,59,Concessions,0,6.233557880718063e-09
+mobilized,Logistic regression,59,Repression,0,4.30417530540639e-09
+mobilized,Logistic regression,59,Status quo,0,4.0728002308844174e-08
+mobilized,Logistic regression,62,Concessions,0,0.09937114706050533
+mobilized,Logistic regression,62,Repression,0,0.07079156972181136
+mobilized,Logistic regression,62,Status quo,0,0.41890677603206095
+mobilized,Logistic regression,64,Concessions,0,1.4403924594544743e-05
+mobilized,Logistic regression,64,Repression,0,9.945731475693095e-06
+mobilized,Logistic regression,64,Status quo,0,9.410297458257045e-05
+mobilized,Logistic regression,73,Concessions,0,1.8080986526006373e-07
+mobilized,Logistic regression,73,Repression,0,1.248464222149659e-07
+mobilized,Logistic regression,73,Status quo,0,1.1813506245866375e-06
+mobilized,Logistic regression,75,Concessions,0,0.12052571458303346
+mobilized,Logistic regression,75,Repression,0,0.08644597170615381
+mobilized,Logistic regression,75,Status quo,0,0.4724049322501373
+mobilized,Logistic regression,76,Concessions,1,0.9998481133114642
+mobilized,Logistic regression,76,Repression,1,0.9997800438083184
+mobilized,Logistic regression,76,Status quo,1,0.9999767502408861
+mobilized,Logistic regression,80,Concessions,0,0.0002963021388014674
+mobilized,Logistic regression,80,Repression,0,0.00020461080857180612
+mobilized,Logistic regression,80,Status quo,0,0.0019327710460226562
+mobilized,Logistic regression,84,Concessions,1,0.989774566581441
+mobilized,Logistic regression,84,Repression,1,0.9852585001807556
+mobilized,Logistic regression,84,Status quo,1,0.9984212907935807
+mobilized,Logistic regression,89,Concessions,0,0.0006600964391018132
+mobilized,Logistic regression,89,Repression,0,0.00045587952172033725
+mobilized,Logistic regression,89,Status quo,0,0.00429715516722553
+mobilized,Logistic regression,90,Concessions,0,3.084259907442208e-08
+mobilized,Logistic regression,90,Repression,0,2.1296337796504182e-08
+mobilized,Logistic regression,90,Status quo,0,2.0151529821164856e-07
+mobilized,Logistic regression,91,Concessions,0,0.00018517052562476256
+mobilized,Logistic regression,91,Repression,0,0.00012786471208843988
+mobilized,Logistic regression,91,Status quo,0,0.0012086044942436387
+mobilized,Logistic regression,93,Concessions,0,0.2353069756374038
+mobilized,Logistic regression,93,Repression,0,0.1752386598782989
+mobilized,Logistic regression,93,Status quo,1,0.667829633661024
+mobilized,Logistic regression,96,Concessions,0,0.054377697556940836
+mobilized,Logistic regression,96,Repression,0,0.038189720253689455
+mobilized,Logistic regression,96,Status quo,0,0.2731060357656871
+mobilized,Logistic regression,104,Concessions,0,7.368996077835254e-06
+mobilized,Logistic regression,104,Repression,0,5.088189414696282e-06
+mobilized,Logistic regression,104,Status quo,0,4.8144617811223985e-05
+mobilized,Logistic regression,105,Concessions,1,0.974941671457679
+mobilized,Logistic regression,105,Repression,1,0.9641121797854496
+mobilized,Logistic regression,105,Status quo,1,0.996081577639081
+mobilized,Logistic regression,110,Concessions,0,6.197009524829885e-07
+mobilized,Logistic regression,110,Repression,0,4.2789400434152566e-07
+mobilized,Logistic regression,110,Status quo,0,4.048907000894428e-06
+mobilized,Logistic regression,112,Concessions,0,0.02993545297243357
+mobilized,Logistic regression,112,Repression,0,0.020863275623948165
+mobilized,Logistic regression,112,Status quo,0,0.16779295311405945
+mobilized,Logistic regression,115,Concessions,1,0.9999937377489206
+mobilized,Logistic regression,115,Repression,1,0.9999909306679458
+mobilized,Logistic regression,115,Status quo,1,0.9999990415363373
+mobilized,Logistic regression,116,Concessions,0,3.835696603881213e-07
+mobilized,Logistic regression,116,Repression,0,2.648489489556696e-07
+mobilized,Logistic regression,116,Status quo,0,2.5061118695412026e-06
+mobilized,Logistic regression,118,Concessions,0,0.1989853726178615
+mobilized,Logistic regression,118,Repression,0,0.14641380945625346
+mobilized,Logistic regression,118,Status quo,1,0.6187676386588068
+mobilized,Logistic regression,132,Concessions,0,2.1765589735218526e-08
+mobilized,Logistic regression,132,Repression,0,1.5028803147250856e-08
+mobilized,Logistic regression,132,Status quo,0,1.4220914119369564e-07
+mobilized,Logistic regression,133,Concessions,0,0.06808812019310266
+mobilized,Logistic regression,133,Repression,0,0.04802590746712753
+mobilized,Logistic regression,133,Status quo,0,0.32312073788256856
+mobilized,Logistic regression,140,Concessions,0,0.0008482736919852382
+mobilized,Logistic regression,140,Repression,0,0.0005858736867529387
+mobilized,Logistic regression,140,Status quo,0,0.005516444945928682
+mobilized,Logistic regression,143,Concessions,1,0.9999985723027791
+mobilized,Logistic regression,143,Repression,1,0.9999979323268797
+mobilized,Logistic regression,143,Status quo,1,0.9999997814858768
+mobilized,Logistic regression,145,Concessions,0,0.003359391629485664
+mobilized,Logistic regression,145,Repression,0,0.0023220223586382267
+mobilized,Logistic regression,145,Status quo,0,0.02154857008352739
+mobilized,Logistic regression,148,Concessions,1,0.9999383524538108
+mobilized,Logistic regression,148,Repression,1,0.9999107208926589
+mobilized,Logistic regression,148,Status quo,1,0.9999905641431531
+mobilized,Logistic regression,149,Concessions,0,2.4763525959927012e-05
+mobilized,Logistic regression,149,Repression,0,1.7098962695959003e-05
+mobilized,Logistic regression,149,Status quo,0,0.00016177451274296056
+mobilized,Logistic regression,154,Concessions,0,0.01642703784633779
+mobilized,Logistic regression,154,Repression,0,0.011400580910335072
+mobilized,Logistic regression,154,Status quo,0,0.09838541700675635
+mobilized,Logistic regression,167,Concessions,1,0.9999976952705918
+mobilized,Logistic regression,167,Repression,1,0.9999966621598028
+mobilized,Logistic regression,167,Status quo,1,0.9999996472527278
+mobilized,Logistic regression,174,Concessions,0,0.00042456744081997437
+mobilized,Logistic regression,174,Repression,0,0.00029319577966775863
+mobilized,Logistic regression,174,Status quo,0,0.0027674811512387962
+mobilized,Logistic regression,181,Concessions,0,0.13223062230829238
+mobilized,Logistic regression,181,Repression,0,0.0951994682853906
+mobilized,Logistic regression,181,Status quo,1,0.498897552025507
+mobilized,Logistic regression,183,Concessions,0,0.007506331080698343
+mobilized,Logistic regression,183,Repression,0,0.0051950753561094305
+mobilized,Logistic regression,183,Status quo,0,0.04708796376438726
+mobilized,Logistic regression,187,Concessions,1,0.9858665348152329
+mobilized,Logistic regression,187,Repression,1,0.979659954034523
+mobilized,Logistic regression,187,Status quo,1,0.9978106181040164
+mobilized,Logistic regression,192,Concessions,0,0.00036941681771672356
+mobilized,Logistic regression,192,Repression,0,0.0002551057674109419
+mobilized,Logistic regression,192,Status quo,0,0.002408723214669929
+mobilized,Logistic regression,196,Concessions,0,3.2189692115100593e-06
+mobilized,Logistic regression,196,Repression,0,2.2226506645933395e-06
+mobilized,Logistic regression,196,Status quo,0,2.103130463624967e-05
+mobilized,Logistic regression,217,Concessions,1,0.6954038610037043
+mobilized,Logistic regression,217,Repression,1,0.6118616388676696
+mobilized,Logistic regression,217,Status quo,1,0.9371725099427994
+mobilized,Logistic regression,220,Concessions,0,1.3048786584088489e-05
+mobilized,Logistic regression,220,Repression,0,9.010021689754629e-06
+mobilized,Logistic regression,220,Status quo,0,8.525029630878373e-05
+mobilized,Logistic regression,226,Concessions,0,0.030561927291917704
+mobilized,Logistic regression,226,Repression,0,0.021304061478321805
+mobilized,Logistic regression,226,Status quo,0,0.17079648480924503
+mobilized,Logistic regression,227,Concessions,1,0.9997545500131498
+mobilized,Logistic regression,227,Repression,1,0.9996445641100635
+mobilized,Logistic regression,227,Status quo,1,0.9999624252432467
+mobilized,Logistic regression,230,Concessions,1,0.7532091803717927
+mobilized,Logistic regression,230,Repression,1,0.6781843274395438
+mobilized,Logistic regression,230,Status quo,1,0.9522464533398637
+mobilized,Logistic regression,235,Concessions,0,0.0002667622514894995
+mobilized,Logistic regression,235,Repression,0,0.00018421041813328307
+mobilized,Logistic regression,235,Status quo,0,0.00174036716085683
+mobilized,Logistic regression,236,Concessions,0,2.0882780853863205e-05
+mobilized,Logistic regression,236,Repression,0,1.441933036852727e-05
+mobilized,Logistic regression,236,Status quo,0,0.00013642541222321015
+mobilized,Logistic regression,237,Concessions,0,0.2769195011824602
+mobilized,Logistic regression,237,Repression,0,0.20913365994843353
+mobilized,Logistic regression,237,Status quo,1,0.7144661323885564
+mobilized,Logistic regression,238,Concessions,0,0.0054468756000039704
+mobilized,Logistic regression,238,Repression,0,0.0037673346708493897
+mobilized,Logistic regression,238,Status quo,0,0.03454679987584667
+mobilized,Logistic regression,247,Concessions,0,0.0010077227681836722
+mobilized,Logistic regression,247,Repression,0,0.0006960340812150629
+mobilized,Logistic regression,247,Status quo,0,0.006547614836422938
+mobilized,Logistic regression,248,Concessions,1,0.9926580157328987
+mobilized,Logistic regression,248,Repression,1,0.9894017896977194
+mobilized,Logistic regression,248,Status quo,1,0.9988692533401302
+mobilized,Logistic regression,249,Concessions,0,0.530966546591513
+mobilized,Logistic regression,249,Repression,0,0.43872534584511685
+mobilized,Logistic regression,249,Status quo,1,0.8809013573018462
+mobilized,Logistic regression,252,Concessions,0,0.1118051512530282
+mobilized,Logistic regression,252,Repression,0,0.07996702017325209
+mobilized,Logistic regression,252,Status quo,0,0.4512887772395609
+mobilized,Logistic regression,256,Concessions,0,7.694713313600187e-08
+mobilized,Logistic regression,256,Repression,0,5.313080649160004e-08
+mobilized,Logistic regression,256,Status quo,0,5.027468822264293e-07
+mobilized,Logistic regression,260,Concessions,1,0.8381447510359171
+mobilized,Logistic regression,260,Repression,1,0.7814483526552128
+mobilized,Logistic regression,260,Status quo,1,0.9712921601583739
+mobilized,Logistic regression,267,Concessions,0,0.0004914898040418962
+mobilized,Logistic regression,267,Repression,0,0.0003394177408979275
+mobilized,Logistic regression,267,Status quo,0,0.0032025216507329634
+mobilized,Logistic regression,268,Concessions,0,9.927815304421815e-05
+mobilized,Logistic regression,268,Repression,0,6.855213553922899e-05
+mobilized,Logistic regression,268,Status quo,0,0.0006482944331039453
+mobilized,Logistic regression,270,Concessions,1,0.8784967036915655
+mobilized,Logistic regression,270,Repression,1,0.8331208838820717
+mobilized,Logistic regression,270,Status quo,1,0.979270283040842
+mobilized,Logistic regression,272,Concessions,0,0.0010284037548487423
+mobilized,Logistic regression,272,Repression,0,0.0007103229862476977
+mobilized,Logistic regression,272,Status quo,0,0.006681227865754162
+mobilized,Logistic regression,277,Concessions,0,1.6639099842293751e-06
+mobilized,Logistic regression,277,Repression,0,1.1489046987475705e-06
+mobilized,Logistic regression,277,Status quo,0,1.0871336938917769e-05
+mobilized,Logistic regression,284,Concessions,0,3.405485148585452e-05
+mobilized,Logistic regression,284,Repression,0,2.3514596052441818e-05
+mobilized,Logistic regression,284,Status quo,0,0.0002224612040871629
+mobilized,Logistic regression,286,Concessions,0,7.425555430008806e-07
+mobilized,Logistic regression,286,Repression,0,5.127232345691296e-07
+mobilized,Logistic regression,286,Status quo,0,4.851592176220285e-06
+mobilized,Logistic regression,289,Concessions,0,0.010414196589333007
+mobilized,Logistic regression,289,Repression,0,0.00721409524952817
+mobilized,Logistic regression,289,Status quo,0,0.064335349509197
+mobilized,XGBoost,2,Concessions,0,0.014831914566457272
+mobilized,XGBoost,2,Repression,0,0.014831914566457272
+mobilized,XGBoost,2,Status quo,0,0.03075403720140457
+mobilized,XGBoost,13,Concessions,0,0.018011653795838356
+mobilized,XGBoost,13,Repression,0,0.01679014228284359
+mobilized,XGBoost,13,Status quo,0,0.07291155308485031
+mobilized,XGBoost,15,Concessions,0,0.004066845402121544
+mobilized,XGBoost,15,Repression,0,0.004066845402121544
+mobilized,XGBoost,15,Status quo,0,0.005575638264417648
+mobilized,XGBoost,17,Concessions,0,0.027315635234117508
+mobilized,XGBoost,17,Repression,0,0.027315635234117508
+mobilized,XGBoost,17,Status quo,0,0.03898448124527931
+mobilized,XGBoost,18,Concessions,0,0.07248011976480484
+mobilized,XGBoost,18,Repression,0,0.06781976670026779
+mobilized,XGBoost,18,Status quo,0,0.07448241114616394
+mobilized,XGBoost,22,Concessions,1,0.9311739206314087
+mobilized,XGBoost,22,Repression,1,0.9273543357849121
+mobilized,XGBoost,22,Status quo,1,0.9619653224945068
+mobilized,XGBoost,23,Concessions,0,0.364926815032959
+mobilized,XGBoost,23,Repression,0,0.364926815032959
+mobilized,XGBoost,23,Status quo,1,0.546897292137146
+mobilized,XGBoost,29,Concessions,0,0.08886699378490448
+mobilized,XGBoost,29,Repression,0,0.08886699378490448
+mobilized,XGBoost,29,Status quo,0,0.17695365846157074
+mobilized,XGBoost,31,Concessions,0,0.03338529169559479
+mobilized,XGBoost,31,Repression,0,0.03338529169559479
+mobilized,XGBoost,31,Status quo,0,0.04072339087724686
+mobilized,XGBoost,33,Concessions,0,0.14536666870117188
+mobilized,XGBoost,33,Repression,0,0.14214763045310974
+mobilized,XGBoost,33,Status quo,1,0.30278146266937256
+mobilized,XGBoost,37,Concessions,0,0.005718405824154615
+mobilized,XGBoost,37,Repression,0,0.005718405824154615
+mobilized,XGBoost,37,Status quo,0,0.008319707587361336
+mobilized,XGBoost,42,Concessions,0,0.015466463752090931
+mobilized,XGBoost,42,Repression,0,0.01654726266860962
+mobilized,XGBoost,42,Status quo,0,0.0333142951130867
+mobilized,XGBoost,46,Concessions,0,0.018013911321759224
+mobilized,XGBoost,46,Repression,0,0.018013911321759224
+mobilized,XGBoost,46,Status quo,0,0.022938866168260574
+mobilized,XGBoost,48,Concessions,1,0.7771968841552734
+mobilized,XGBoost,48,Repression,1,0.7575651407241821
+mobilized,XGBoost,48,Status quo,1,0.8324584364891052
+mobilized,XGBoost,49,Concessions,0,0.03223385289311409
+mobilized,XGBoost,49,Repression,0,0.031629156321287155
+mobilized,XGBoost,49,Status quo,0,0.07398290932178497
+mobilized,XGBoost,54,Concessions,0,0.011222194880247116
+mobilized,XGBoost,54,Repression,0,0.011222194880247116
+mobilized,XGBoost,54,Status quo,0,0.014293625019490719
+mobilized,XGBoost,56,Concessions,0,0.0072560557164251804
+mobilized,XGBoost,56,Repression,0,0.0072560557164251804
+mobilized,XGBoost,56,Status quo,0,0.007913248613476753
+mobilized,XGBoost,59,Concessions,0,0.002467884449288249
+mobilized,XGBoost,59,Repression,0,0.002467884449288249
+mobilized,XGBoost,59,Status quo,0,0.004065319895744324
+mobilized,XGBoost,62,Concessions,0,0.05293813720345497
+mobilized,XGBoost,62,Repression,0,0.05293813720345497
+mobilized,XGBoost,62,Status quo,0,0.08692695200443268
+mobilized,XGBoost,64,Concessions,0,0.009313034825026989
+mobilized,XGBoost,64,Repression,0,0.009313034825026989
+mobilized,XGBoost,64,Status quo,0,0.016002830117940903
+mobilized,XGBoost,73,Concessions,0,0.011541372165083885
+mobilized,XGBoost,73,Repression,0,0.011541372165083885
+mobilized,XGBoost,73,Status quo,0,0.01595090888440609
+mobilized,XGBoost,75,Concessions,0,0.18992580473423004
+mobilized,XGBoost,75,Repression,0,0.17917269468307495
+mobilized,XGBoost,75,Status quo,0,0.5621666312217712
+mobilized,XGBoost,76,Concessions,1,0.9230270981788635
+mobilized,XGBoost,76,Repression,1,0.9221125245094299
+mobilized,XGBoost,76,Status quo,1,0.9658228754997253
+mobilized,XGBoost,80,Concessions,0,0.026478087529540062
+mobilized,XGBoost,80,Repression,0,0.02469683438539505
+mobilized,XGBoost,80,Status quo,0,0.08868499100208282
+mobilized,XGBoost,84,Concessions,1,0.8501922488212585
+mobilized,XGBoost,84,Repression,1,0.848554253578186
+mobilized,XGBoost,84,Status quo,1,0.9042940735816956
+mobilized,XGBoost,89,Concessions,0,0.03035157546401024
+mobilized,XGBoost,89,Repression,0,0.029781104996800423
+mobilized,XGBoost,89,Status quo,0,0.05192761495709419
+mobilized,XGBoost,90,Concessions,0,0.004962235689163208
+mobilized,XGBoost,90,Repression,0,0.004962235689163208
+mobilized,XGBoost,90,Status quo,0,0.012042354792356491
+mobilized,XGBoost,91,Concessions,0,0.017367346212267876
+mobilized,XGBoost,91,Repression,0,0.017367346212267876
+mobilized,XGBoost,91,Status quo,0,0.027339134365320206
+mobilized,XGBoost,93,Concessions,0,0.1547725945711136
+mobilized,XGBoost,93,Repression,0,0.1456519216299057
+mobilized,XGBoost,93,Status quo,1,0.5772042870521545
+mobilized,XGBoost,96,Concessions,0,0.023552006110548973
+mobilized,XGBoost,96,Repression,0,0.023552006110548973
+mobilized,XGBoost,96,Status quo,0,0.043619800359010696
+mobilized,XGBoost,104,Concessions,0,0.008558128960430622
+mobilized,XGBoost,104,Repression,0,0.008558128960430622
+mobilized,XGBoost,104,Status quo,0,0.010699556209146976
+mobilized,XGBoost,105,Concessions,1,0.5910220742225647
+mobilized,XGBoost,105,Repression,1,0.5911582708358765
+mobilized,XGBoost,105,Status quo,1,0.8224726915359497
+mobilized,XGBoost,110,Concessions,0,0.011478731408715248
+mobilized,XGBoost,110,Repression,0,0.011478731408715248
+mobilized,XGBoost,110,Status quo,0,0.01484807301312685
+mobilized,XGBoost,112,Concessions,0,0.02177903801202774
+mobilized,XGBoost,112,Repression,0,0.021366139873862267
+mobilized,XGBoost,112,Status quo,0,0.029057268053293228
+mobilized,XGBoost,115,Concessions,1,0.9734064936637878
+mobilized,XGBoost,115,Repression,1,0.9695452451705933
+mobilized,XGBoost,115,Status quo,1,0.9899222254753113
+mobilized,XGBoost,116,Concessions,0,0.003266311250627041
+mobilized,XGBoost,116,Repression,0,0.003266311250627041
+mobilized,XGBoost,116,Status quo,0,0.004792382474988699
+mobilized,XGBoost,118,Concessions,0,0.4146674573421478
+mobilized,XGBoost,118,Repression,0,0.39905253052711487
+mobilized,XGBoost,118,Status quo,1,0.567848801612854
+mobilized,XGBoost,132,Concessions,0,0.005012074951082468
+mobilized,XGBoost,132,Repression,0,0.005096238572150469
+mobilized,XGBoost,132,Status quo,0,0.011471446603536606
+mobilized,XGBoost,133,Concessions,0,0.18764467537403107
+mobilized,XGBoost,133,Repression,0,0.18764467537403107
+mobilized,XGBoost,133,Status quo,0,0.2804056704044342
+mobilized,XGBoost,140,Concessions,0,0.10793161392211914
+mobilized,XGBoost,140,Repression,0,0.10521046817302704
+mobilized,XGBoost,140,Status quo,0,0.3823365569114685
+mobilized,XGBoost,143,Concessions,1,0.9754506349563599
+mobilized,XGBoost,143,Repression,1,0.9740196466445923
+mobilized,XGBoost,143,Status quo,1,0.9921922087669373
+mobilized,XGBoost,145,Concessions,0,0.017260489985346794
+mobilized,XGBoost,145,Repression,0,0.017260489985346794
+mobilized,XGBoost,145,Status quo,0,0.052915237843990326
+mobilized,XGBoost,148,Concessions,1,0.9076778292655945
+mobilized,XGBoost,148,Repression,1,0.9021101593971252
+mobilized,XGBoost,148,Status quo,1,0.9738866686820984
+mobilized,XGBoost,149,Concessions,0,0.024418147280812263
+mobilized,XGBoost,149,Repression,0,0.022772232070565224
+mobilized,XGBoost,149,Status quo,0,0.04976140335202217
+mobilized,XGBoost,154,Concessions,0,0.03695354983210564
+mobilized,XGBoost,154,Repression,0,0.03695354983210564
+mobilized,XGBoost,154,Status quo,0,0.06378727406263351
+mobilized,XGBoost,167,Concessions,1,0.9753531813621521
+mobilized,XGBoost,167,Repression,1,0.9737487435340881
+mobilized,XGBoost,167,Status quo,1,0.9893901944160461
+mobilized,XGBoost,174,Concessions,0,0.0321711041033268
+mobilized,XGBoost,174,Repression,0,0.0321711041033268
+mobilized,XGBoost,174,Status quo,0,0.049640409648418427
+mobilized,XGBoost,181,Concessions,0,0.14426858723163605
+mobilized,XGBoost,181,Repression,0,0.13120923936367035
+mobilized,XGBoost,181,Status quo,1,0.22545090317726135
+mobilized,XGBoost,183,Concessions,0,0.018132749944925308
+mobilized,XGBoost,183,Repression,0,0.016903165727853775
+mobilized,XGBoost,183,Status quo,0,0.0791475921869278
+mobilized,XGBoost,187,Concessions,1,0.6772185564041138
+mobilized,XGBoost,187,Repression,1,0.6643851399421692
+mobilized,XGBoost,187,Status quo,1,0.7442125082015991
+mobilized,XGBoost,192,Concessions,0,0.010591425001621246
+mobilized,XGBoost,192,Repression,0,0.010591425001621246
+mobilized,XGBoost,192,Status quo,0,0.00917825661599636
+mobilized,XGBoost,196,Concessions,0,0.0065294611267745495
+mobilized,XGBoost,196,Repression,0,0.0065294611267745495
+mobilized,XGBoost,196,Status quo,0,0.011201788671314716
+mobilized,XGBoost,217,Concessions,1,0.5118062496185303
+mobilized,XGBoost,217,Repression,1,0.49394118785858154
+mobilized,XGBoost,217,Status quo,1,0.8599939346313477
+mobilized,XGBoost,220,Concessions,0,0.005733463913202286
+mobilized,XGBoost,220,Repression,0,0.005733463913202286
+mobilized,XGBoost,220,Status quo,0,0.00587133364751935
+mobilized,XGBoost,226,Concessions,0,0.09655251353979111
+mobilized,XGBoost,226,Repression,0,0.09049537032842636
+mobilized,XGBoost,226,Status quo,0,0.1914791464805603
+mobilized,XGBoost,227,Concessions,1,0.9554470181465149
+mobilized,XGBoost,227,Repression,1,0.9505214095115662
+mobilized,XGBoost,227,Status quo,1,0.9758793115615845
+mobilized,XGBoost,230,Concessions,1,0.3688850998878479
+mobilized,XGBoost,230,Repression,1,0.3688850998878479
+mobilized,XGBoost,230,Status quo,1,0.4363155961036682
+mobilized,XGBoost,235,Concessions,0,0.031989436596632004
+mobilized,XGBoost,235,Repression,0,0.031989436596632004
+mobilized,XGBoost,235,Status quo,0,0.036232076585292816
+mobilized,XGBoost,236,Concessions,0,0.010902507230639458
+mobilized,XGBoost,236,Repression,0,0.010902507230639458
+mobilized,XGBoost,236,Status quo,0,0.019671158865094185
+mobilized,XGBoost,237,Concessions,0,0.3624095916748047
+mobilized,XGBoost,237,Repression,0,0.34759393334388733
+mobilized,XGBoost,237,Status quo,1,0.448958158493042
+mobilized,XGBoost,238,Concessions,0,0.18490508198738098
+mobilized,XGBoost,238,Repression,0,0.16889329254627228
+mobilized,XGBoost,238,Status quo,0,0.5754773616790771
+mobilized,XGBoost,247,Concessions,0,0.011116108857095242
+mobilized,XGBoost,247,Repression,0,0.011116108857095242
+mobilized,XGBoost,247,Status quo,0,0.012844579294323921
+mobilized,XGBoost,248,Concessions,1,0.6851362586021423
+mobilized,XGBoost,248,Repression,1,0.6609316468238831
+mobilized,XGBoost,248,Status quo,1,0.8592365384101868
+mobilized,XGBoost,249,Concessions,0,0.37061649560928345
+mobilized,XGBoost,249,Repression,0,0.3645370304584503
+mobilized,XGBoost,249,Status quo,1,0.7221768498420715
+mobilized,XGBoost,252,Concessions,0,0.3949424624443054
+mobilized,XGBoost,252,Repression,0,0.368975967168808
+mobilized,XGBoost,252,Status quo,0,0.4943527281284332
+mobilized,XGBoost,256,Concessions,0,0.001839272677898407
+mobilized,XGBoost,256,Repression,0,0.001839272677898407
+mobilized,XGBoost,256,Status quo,0,0.0032020844519138336
+mobilized,XGBoost,260,Concessions,1,0.34533610939979553
+mobilized,XGBoost,260,Repression,1,0.34533610939979553
+mobilized,XGBoost,260,Status quo,1,0.3458637297153473
+mobilized,XGBoost,267,Concessions,0,0.022884400561451912
+mobilized,XGBoost,267,Repression,0,0.022884400561451912
+mobilized,XGBoost,267,Status quo,0,0.02741699479520321
+mobilized,XGBoost,268,Concessions,0,0.008779843337833881
+mobilized,XGBoost,268,Repression,0,0.008779843337833881
+mobilized,XGBoost,268,Status quo,0,0.02391267940402031
+mobilized,XGBoost,270,Concessions,1,0.30802083015441895
+mobilized,XGBoost,270,Repression,1,0.2976582944393158
+mobilized,XGBoost,270,Status quo,1,0.5858921408653259
+mobilized,XGBoost,272,Concessions,0,0.04249584674835205
+mobilized,XGBoost,272,Repression,0,0.039680954068899155
+mobilized,XGBoost,272,Status quo,0,0.15559698641300201
+mobilized,XGBoost,277,Concessions,0,0.01038077287375927
+mobilized,XGBoost,277,Repression,0,0.009671668522059917
+mobilized,XGBoost,277,Status quo,0,0.04364464432001114
+mobilized,XGBoost,284,Concessions,0,0.01605060324072838
+mobilized,XGBoost,284,Repression,0,0.015605418011546135
+mobilized,XGBoost,284,Status quo,0,0.06461955606937408
+mobilized,XGBoost,286,Concessions,0,0.0023979726247489452
+mobilized,XGBoost,286,Repression,0,0.0023979726247489452
+mobilized,XGBoost,286,Status quo,0,0.004095517564564943
+mobilized,XGBoost,289,Concessions,0,0.19328342378139496
+mobilized,XGBoost,289,Repression,0,0.19328342378139496
+mobilized,XGBoost,289,Status quo,0,0.345532089471817
+collapsed,Training prevalence,2,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,2,Repression,1,0.3244444444444444
+collapsed,Training prevalence,2,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,13,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,13,Repression,0,0.3244444444444444
+collapsed,Training prevalence,13,Status quo,0,0.3244444444444444
+collapsed,Training prevalence,15,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,15,Repression,0,0.3244444444444444
+collapsed,Training prevalence,15,Status quo,0,0.3244444444444444
+collapsed,Training prevalence,17,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,17,Repression,0,0.3244444444444444
+collapsed,Training prevalence,17,Status quo,0,0.3244444444444444
+collapsed,Training prevalence,18,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,18,Repression,1,0.3244444444444444
+collapsed,Training prevalence,18,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,22,Concessions,1,0.3244444444444444
+collapsed,Training prevalence,22,Repression,1,0.3244444444444444
+collapsed,Training prevalence,22,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,23,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,23,Repression,0,0.3244444444444444
+collapsed,Training prevalence,23,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,29,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,29,Repression,0,0.3244444444444444
+collapsed,Training prevalence,29,Status quo,0,0.3244444444444444
+collapsed,Training prevalence,31,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,31,Repression,1,0.3244444444444444
+collapsed,Training prevalence,31,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,33,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,33,Repression,1,0.3244444444444444
+collapsed,Training prevalence,33,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,37,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,37,Repression,0,0.3244444444444444
+collapsed,Training prevalence,37,Status quo,0,0.3244444444444444
+collapsed,Training prevalence,42,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,42,Repression,0,0.3244444444444444
+collapsed,Training prevalence,42,Status quo,0,0.3244444444444444
+collapsed,Training prevalence,46,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,46,Repression,1,0.3244444444444444
+collapsed,Training prevalence,46,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,48,Concessions,1,0.3244444444444444
+collapsed,Training prevalence,48,Repression,1,0.3244444444444444
+collapsed,Training prevalence,48,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,49,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,49,Repression,0,0.3244444444444444
+collapsed,Training prevalence,49,Status quo,0,0.3244444444444444
+collapsed,Training prevalence,54,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,54,Repression,1,0.3244444444444444
+collapsed,Training prevalence,54,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,56,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,56,Repression,1,0.3244444444444444
+collapsed,Training prevalence,56,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,59,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,59,Repression,0,0.3244444444444444
+collapsed,Training prevalence,59,Status quo,0,0.3244444444444444
+collapsed,Training prevalence,62,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,62,Repression,0,0.3244444444444444
+collapsed,Training prevalence,62,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,64,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,64,Repression,0,0.3244444444444444
+collapsed,Training prevalence,64,Status quo,0,0.3244444444444444
+collapsed,Training prevalence,73,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,73,Repression,0,0.3244444444444444
+collapsed,Training prevalence,73,Status quo,0,0.3244444444444444
+collapsed,Training prevalence,75,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,75,Repression,0,0.3244444444444444
+collapsed,Training prevalence,75,Status quo,0,0.3244444444444444
+collapsed,Training prevalence,76,Concessions,1,0.3244444444444444
+collapsed,Training prevalence,76,Repression,1,0.3244444444444444
+collapsed,Training prevalence,76,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,80,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,80,Repression,0,0.3244444444444444
+collapsed,Training prevalence,80,Status quo,0,0.3244444444444444
+collapsed,Training prevalence,84,Concessions,1,0.3244444444444444
+collapsed,Training prevalence,84,Repression,1,0.3244444444444444
+collapsed,Training prevalence,84,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,89,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,89,Repression,1,0.3244444444444444
+collapsed,Training prevalence,89,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,90,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,90,Repression,0,0.3244444444444444
+collapsed,Training prevalence,90,Status quo,0,0.3244444444444444
+collapsed,Training prevalence,91,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,91,Repression,0,0.3244444444444444
+collapsed,Training prevalence,91,Status quo,0,0.3244444444444444
+collapsed,Training prevalence,93,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,93,Repression,0,0.3244444444444444
+collapsed,Training prevalence,93,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,96,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,96,Repression,1,0.3244444444444444
+collapsed,Training prevalence,96,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,104,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,104,Repression,0,0.3244444444444444
+collapsed,Training prevalence,104,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,105,Concessions,1,0.3244444444444444
+collapsed,Training prevalence,105,Repression,1,0.3244444444444444
+collapsed,Training prevalence,105,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,110,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,110,Repression,1,0.3244444444444444
+collapsed,Training prevalence,110,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,112,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,112,Repression,1,0.3244444444444444
+collapsed,Training prevalence,112,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,115,Concessions,1,0.3244444444444444
+collapsed,Training prevalence,115,Repression,1,0.3244444444444444
+collapsed,Training prevalence,115,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,116,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,116,Repression,0,0.3244444444444444
+collapsed,Training prevalence,116,Status quo,0,0.3244444444444444
+collapsed,Training prevalence,118,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,118,Repression,0,0.3244444444444444
+collapsed,Training prevalence,118,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,132,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,132,Repression,0,0.3244444444444444
+collapsed,Training prevalence,132,Status quo,0,0.3244444444444444
+collapsed,Training prevalence,133,Concessions,1,0.3244444444444444
+collapsed,Training prevalence,133,Repression,1,0.3244444444444444
+collapsed,Training prevalence,133,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,140,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,140,Repression,0,0.3244444444444444
+collapsed,Training prevalence,140,Status quo,0,0.3244444444444444
+collapsed,Training prevalence,143,Concessions,1,0.3244444444444444
+collapsed,Training prevalence,143,Repression,1,0.3244444444444444
+collapsed,Training prevalence,143,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,145,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,145,Repression,0,0.3244444444444444
+collapsed,Training prevalence,145,Status quo,0,0.3244444444444444
+collapsed,Training prevalence,148,Concessions,1,0.3244444444444444
+collapsed,Training prevalence,148,Repression,1,0.3244444444444444
+collapsed,Training prevalence,148,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,149,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,149,Repression,0,0.3244444444444444
+collapsed,Training prevalence,149,Status quo,0,0.3244444444444444
+collapsed,Training prevalence,154,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,154,Repression,0,0.3244444444444444
+collapsed,Training prevalence,154,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,167,Concessions,1,0.3244444444444444
+collapsed,Training prevalence,167,Repression,1,0.3244444444444444
+collapsed,Training prevalence,167,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,174,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,174,Repression,1,0.3244444444444444
+collapsed,Training prevalence,174,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,181,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,181,Repression,0,0.3244444444444444
+collapsed,Training prevalence,181,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,183,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,183,Repression,0,0.3244444444444444
+collapsed,Training prevalence,183,Status quo,0,0.3244444444444444
+collapsed,Training prevalence,187,Concessions,1,0.3244444444444444
+collapsed,Training prevalence,187,Repression,1,0.3244444444444444
+collapsed,Training prevalence,187,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,192,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,192,Repression,1,0.3244444444444444
+collapsed,Training prevalence,192,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,196,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,196,Repression,0,0.3244444444444444
+collapsed,Training prevalence,196,Status quo,0,0.3244444444444444
+collapsed,Training prevalence,217,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,217,Repression,1,0.3244444444444444
+collapsed,Training prevalence,217,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,220,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,220,Repression,0,0.3244444444444444
+collapsed,Training prevalence,220,Status quo,0,0.3244444444444444
+collapsed,Training prevalence,226,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,226,Repression,0,0.3244444444444444
+collapsed,Training prevalence,226,Status quo,0,0.3244444444444444
+collapsed,Training prevalence,227,Concessions,1,0.3244444444444444
+collapsed,Training prevalence,227,Repression,1,0.3244444444444444
+collapsed,Training prevalence,227,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,230,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,230,Repression,1,0.3244444444444444
+collapsed,Training prevalence,230,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,235,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,235,Repression,0,0.3244444444444444
+collapsed,Training prevalence,235,Status quo,0,0.3244444444444444
+collapsed,Training prevalence,236,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,236,Repression,0,0.3244444444444444
+collapsed,Training prevalence,236,Status quo,0,0.3244444444444444
+collapsed,Training prevalence,237,Concessions,1,0.3244444444444444
+collapsed,Training prevalence,237,Repression,1,0.3244444444444444
+collapsed,Training prevalence,237,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,238,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,238,Repression,0,0.3244444444444444
+collapsed,Training prevalence,238,Status quo,0,0.3244444444444444
+collapsed,Training prevalence,247,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,247,Repression,1,0.3244444444444444
+collapsed,Training prevalence,247,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,248,Concessions,1,0.3244444444444444
+collapsed,Training prevalence,248,Repression,1,0.3244444444444444
+collapsed,Training prevalence,248,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,249,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,249,Repression,0,0.3244444444444444
+collapsed,Training prevalence,249,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,252,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,252,Repression,0,0.3244444444444444
+collapsed,Training prevalence,252,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,256,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,256,Repression,0,0.3244444444444444
+collapsed,Training prevalence,256,Status quo,0,0.3244444444444444
+collapsed,Training prevalence,260,Concessions,1,0.3244444444444444
+collapsed,Training prevalence,260,Repression,1,0.3244444444444444
+collapsed,Training prevalence,260,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,267,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,267,Repression,1,0.3244444444444444
+collapsed,Training prevalence,267,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,268,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,268,Repression,0,0.3244444444444444
+collapsed,Training prevalence,268,Status quo,0,0.3244444444444444
+collapsed,Training prevalence,270,Concessions,1,0.3244444444444444
+collapsed,Training prevalence,270,Repression,1,0.3244444444444444
+collapsed,Training prevalence,270,Status quo,1,0.3244444444444444
+collapsed,Training prevalence,272,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,272,Repression,0,0.3244444444444444
+collapsed,Training prevalence,272,Status quo,0,0.3244444444444444
+collapsed,Training prevalence,277,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,277,Repression,0,0.3244444444444444
+collapsed,Training prevalence,277,Status quo,0,0.3244444444444444
+collapsed,Training prevalence,284,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,284,Repression,0,0.3244444444444444
+collapsed,Training prevalence,284,Status quo,0,0.3244444444444444
+collapsed,Training prevalence,286,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,286,Repression,0,0.3244444444444444
+collapsed,Training prevalence,286,Status quo,0,0.3244444444444444
+collapsed,Training prevalence,289,Concessions,0,0.3244444444444444
+collapsed,Training prevalence,289,Repression,1,0.3244444444444444
+collapsed,Training prevalence,289,Status quo,1,0.3244444444444444
+collapsed,Logistic regression,2,Concessions,0,0.0608677958179216
+collapsed,Logistic regression,2,Repression,1,0.41611915854490067
+collapsed,Logistic regression,2,Status quo,1,0.8989565280149829
+collapsed,Logistic regression,13,Concessions,0,0.0006015583436569004
+collapsed,Logistic regression,13,Repression,0,0.0065751663358960604
+collapsed,Logistic regression,13,Status quo,0,0.07631867765491501
+collapsed,Logistic regression,15,Concessions,0,1.564937112977636e-05
+collapsed,Logistic regression,15,Repression,0,0.00017205274394571583
+collapsed,Logistic regression,15,Status quo,0,0.002143588048483084
+collapsed,Logistic regression,17,Concessions,0,1.628216788464185e-05
+collapsed,Logistic regression,17,Repression,0,0.000179008723204202
+collapsed,Logistic regression,17,Status quo,0,0.0022300741181358894
+collapsed,Logistic regression,18,Concessions,0,0.20806631101660442
+collapsed,Logistic regression,18,Repression,1,0.7428636326882638
+collapsed,Logistic regression,18,Status quo,1,0.9730201641305303
+collapsed,Logistic regression,22,Concessions,1,0.9961220654549121
+collapsed,Logistic regression,22,Repression,1,0.999646082907155
+collapsed,Logistic regression,22,Status quo,1,0.9999716400141913
+collapsed,Logistic regression,23,Concessions,0,0.019837725399402817
+collapsed,Logistic regression,23,Repression,0,0.1820371801549123
+collapsed,Logistic regression,23,Status quo,1,0.7353236867623976
+collapsed,Logistic regression,29,Concessions,0,0.0006637156123793306
+collapsed,Logistic regression,29,Repression,0,0.007250081390518795
+collapsed,Logistic regression,29,Status quo,0,0.0835504031554324
+collapsed,Logistic regression,31,Concessions,0,0.4295753582913865
+collapsed,Logistic regression,31,Repression,1,0.8922509849993
+collapsed,Logistic regression,31,Status quo,1,0.9904190556677112
+collapsed,Logistic regression,33,Concessions,0,0.2693811842452401
+collapsed,Logistic regression,33,Repression,1,0.802146169053313
+collapsed,Logistic regression,33,Status quo,1,0.9806243325504425
+collapsed,Logistic regression,37,Concessions,0,0.0039047612865649763
+collapsed,Logistic regression,37,Repression,0,0.04132361429007534
+collapsed,Logistic regression,37,Status quo,0,0.3498473296900698
+collapsed,Logistic regression,42,Concessions,0,0.0003229150856342876
+collapsed,Logistic regression,42,Repression,0,0.0035393328148289336
+collapsed,Logistic regression,42,Status quo,0,0.04245767094452847
+collapsed,Logistic regression,46,Concessions,0,0.00903287120929724
+collapsed,Logistic regression,46,Repression,1,0.09109941667098881
+collapsed,Logistic regression,46,Status quo,1,0.5557978222364072
+collapsed,Logistic regression,48,Concessions,1,0.9831274560962416
+collapsed,Logistic regression,48,Repression,1,0.9984416651141187
+collapsed,Logistic regression,48,Status quo,1,0.9998749893944019
+collapsed,Logistic regression,49,Concessions,0,0.001128165992976668
+collapsed,Logistic regression,49,Repression,0,0.012266918543332107
+collapsed,Logistic regression,49,Status quo,0,0.13422619172184014
+collapsed,Logistic regression,54,Concessions,0,0.015604458807908301
+collapsed,Logistic regression,54,Repression,1,0.1484330221234868
+collapsed,Logistic regression,54,Status quo,1,0.6851334576737006
+collapsed,Logistic regression,56,Concessions,0,0.035781776351028347
+collapsed,Logistic regression,56,Repression,1,0.28980070755588005
+collapsed,Logistic regression,56,Status quo,1,0.8359032865075208
+collapsed,Logistic regression,59,Concessions,0,9.365068844020046e-06
+collapsed,Logistic regression,59,Repression,0,0.00010296816313248125
+collapsed,Logistic regression,59,Status quo,0,0.001283886660031526
+collapsed,Logistic regression,62,Concessions,0,0.040324041973400775
+collapsed,Logistic regression,62,Repression,0,0.3160204588829641
+collapsed,Logistic regression,62,Status quo,1,0.8522411597381344
+collapsed,Logistic regression,64,Concessions,0,4.9405773066425706e-05
+collapsed,Logistic regression,64,Repression,0,0.0005429951083863286
+collapsed,Logistic regression,64,Status quo,0,0.006736483158035425
+collapsed,Logistic regression,73,Concessions,0,1.1755095725448493e-06
+collapsed,Logistic regression,73,Repression,0,1.2925689277832135e-05
+collapsed,Logistic regression,73,Status quo,0,0.00016133410957382775
+collapsed,Logistic regression,75,Concessions,0,0.00022973950583871596
+collapsed,Logistic regression,75,Repression,0,0.002520415426145614
+collapsed,Logistic regression,75,Status quo,0,0.030578604185299566
+collapsed,Logistic regression,76,Concessions,1,0.999867495239563
+collapsed,Logistic regression,76,Repression,1,0.9999879482211871
+collapsed,Logistic regression,76,Status quo,1,0.9999990345739264
+collapsed,Logistic regression,80,Concessions,0,2.3417094975080256e-05
+collapsed,Logistic regression,80,Repression,0,0.0002574328803791297
+collapsed,Logistic regression,80,Status quo,0,0.003204195284348369
+collapsed,Logistic regression,84,Concessions,1,0.9954436313833025
+collapsed,Logistic regression,84,Repression,1,0.9995839085508469
+collapsed,Logistic regression,84,Status quo,1,0.999966655968312
+collapsed,Logistic regression,89,Concessions,0,0.011787242617649312
+collapsed,Logistic regression,89,Repression,1,0.11595011489164302
+collapsed,Logistic regression,89,Status quo,1,0.6208260043289134
+collapsed,Logistic regression,90,Concessions,0,5.7388097305750656e-05
+collapsed,Logistic regression,90,Repression,0,0.0006306747007048982
+collapsed,Logistic regression,90,Status quo,0,0.007816428683865487
+collapsed,Logistic regression,91,Concessions,0,0.0009683241076080424
+collapsed,Logistic regression,91,Repression,0,0.010545566851340723
+collapsed,Logistic regression,91,Status quo,0,0.11742550743053848
+collapsed,Logistic regression,93,Concessions,0,0.03716218361263791
+collapsed,Logistic regression,93,Repression,0,0.29795259322506223
+collapsed,Logistic regression,93,Status quo,1,0.8412211938255219
+collapsed,Logistic regression,96,Concessions,0,0.5326363752239309
+collapsed,Logistic regression,96,Repression,1,0.9260992299055157
+collapsed,Logistic regression,96,Status quo,1,0.9936483404888177
+collapsed,Logistic regression,104,Concessions,0,0.0017033526466363176
+collapsed,Logistic regression,104,Repression,0,0.018416406504520044
+collapsed,Logistic regression,104,Status quo,1,0.1897683385285373
+collapsed,Logistic regression,105,Concessions,1,0.9526181678000116
+collapsed,Logistic regression,105,Repression,1,0.9954970169849584
+collapsed,Logistic regression,105,Status quo,1,0.9996377853045925
+collapsed,Logistic regression,110,Concessions,0,0.0035666507317061455
+collapsed,Logistic regression,110,Repression,1,0.03786860938210697
+collapsed,Logistic regression,110,Status quo,1,0.32946199014043626
+collapsed,Logistic regression,112,Concessions,0,0.16300995506017446
+collapsed,Logistic regression,112,Repression,1,0.6816849232717411
+collapsed,Logistic regression,112,Status quo,1,0.9639431327840422
+collapsed,Logistic regression,115,Concessions,1,0.9995437446753349
+collapsed,Logistic regression,115,Repression,1,0.9999584897386665
+collapsed,Logistic regression,115,Status quo,1,0.9999966746672617
+collapsed,Logistic regression,116,Concessions,0,0.0001434143802333444
+collapsed,Logistic regression,116,Repression,0,0.0015747194897229757
+collapsed,Logistic regression,116,Status quo,0,0.019308868505775286
+collapsed,Logistic regression,118,Concessions,0,0.03286232249541536
+collapsed,Logistic regression,118,Repression,0,0.2720023118843418
+collapsed,Logistic regression,118,Status quo,1,0.8234533563867907
+collapsed,Logistic regression,132,Concessions,0,2.5319717752981563e-06
+collapsed,Logistic regression,132,Repression,0,2.784072324663692e-05
+collapsed,Logistic regression,132,Status quo,0,0.0003474390515119613
+collapsed,Logistic regression,133,Concessions,1,0.9630752316894245
+collapsed,Logistic regression,133,Repression,1,0.9965253324074245
+collapsed,Logistic regression,133,Status quo,1,0.9997207670331201
+collapsed,Logistic regression,140,Concessions,0,0.00149769470484321
+collapsed,Logistic regression,140,Repression,0,0.01622565949807785
+collapsed,Logistic regression,140,Status quo,0,0.17073975573963052
+collapsed,Logistic regression,143,Concessions,1,0.9999977114176928
+collapsed,Logistic regression,143,Repression,1,0.9999997918699468
+collapsed,Logistic regression,143,Status quo,1,0.9999999833276073
+collapsed,Logistic regression,145,Concessions,0,0.0007942537416857603
+collapsed,Logistic regression,145,Repression,0,0.008664779738542966
+collapsed,Logistic regression,145,Status quo,0,0.09837809099277924
+collapsed,Logistic regression,148,Concessions,1,0.9993498964823849
+collapsed,Logistic regression,148,Repression,1,0.9999408429366046
+collapsed,Logistic regression,148,Status quo,1,0.9999952609280982
+collapsed,Logistic regression,149,Concessions,0,6.162127311123752e-07
+collapsed,Logistic regression,149,Repression,0,6.775800901119309e-06
+collapsed,Logistic regression,149,Status quo,0,8.457924197312645e-05
+collapsed,Logistic regression,154,Concessions,0,0.08957576380752871
+collapsed,Logistic regression,154,Repression,0,0.5196650687791002
+collapsed,Logistic regression,154,Status quo,1,0.9310614643186678
+collapsed,Logistic regression,167,Concessions,1,0.9999523599463083
+collapsed,Logistic regression,167,Repression,1,0.9999956673021237
+collapsed,Logistic regression,167,Status quo,1,0.9999996529251106
+collapsed,Logistic regression,174,Concessions,0,0.05244035486852777
+collapsed,Logistic regression,174,Repression,1,0.3783196235764205
+collapsed,Logistic regression,174,Status quo,1,0.8836771647610018
+collapsed,Logistic regression,181,Concessions,0,0.004247750565622499
+collapsed,Logistic regression,181,Repression,0,0.04480558276697888
+collapsed,Logistic regression,181,Status quo,1,0.3693111669674437
+collapsed,Logistic regression,183,Concessions,0,0.0013804722843060188
+collapsed,Logistic regression,183,Repression,0,0.014972986156666793
+collapsed,Logistic regression,183,Status quo,0,0.15949205336571434
+collapsed,Logistic regression,187,Concessions,1,0.9959457224947048
+collapsed,Logistic regression,187,Repression,1,0.9996299295509368
+collapsed,Logistic regression,187,Status quo,1,0.9999703451771588
+collapsed,Logistic regression,192,Concessions,0,0.02613919810201972
+collapsed,Logistic regression,192,Repression,1,0.22788267811952517
+collapsed,Logistic regression,192,Status quo,1,0.7865247886483909
+collapsed,Logistic regression,196,Concessions,0,3.280620984166312e-07
+collapsed,Logistic regression,196,Repression,0,3.60734167354446e-06
+collapsed,Logistic regression,196,Status quo,0,4.503044430994141e-05
+collapsed,Logistic regression,217,Concessions,0,0.08417795854315158
+collapsed,Logistic regression,217,Repression,1,0.5026594274137723
+collapsed,Logistic regression,217,Status quo,1,0.926562507857035
+collapsed,Logistic regression,220,Concessions,0,0.004079513744707422
+collapsed,Logistic regression,220,Repression,0,0.043100537860787415
+collapsed,Logistic regression,220,Status quo,0,0.35991023953448487
+collapsed,Logistic regression,226,Concessions,0,0.004430299904467829
+collapsed,Logistic regression,226,Repression,0,0.04664946988518532
+collapsed,Logistic regression,226,Status quo,0,0.3792078182101534
+collapsed,Logistic regression,227,Concessions,1,0.9997043868019562
+collapsed,Logistic regression,227,Repression,1,0.9999731089414363
+collapsed,Logistic regression,227,Status quo,1,0.999997845821444
+collapsed,Logistic regression,230,Concessions,0,0.6783962736010057
+collapsed,Logistic regression,230,Repression,1,0.9586692057522451
+collapsed,Logistic regression,230,Status quo,1,0.9965583179333193
+collapsed,Logistic regression,235,Concessions,0,0.004480638752908363
+collapsed,Logistic regression,235,Repression,0,0.0471567976048195
+collapsed,Logistic regression,235,Status quo,0,0.38188309267898823
+collapsed,Logistic regression,236,Concessions,0,2.248410996686975e-06
+collapsed,Logistic regression,236,Repression,0,2.4722852892703163e-05
+collapsed,Logistic regression,236,Status quo,0,0.0003085405484040839
+collapsed,Logistic regression,237,Concessions,1,0.7377459153971169
+collapsed,Logistic regression,237,Repression,1,0.9686840946617578
+collapsed,Logistic regression,237,Status quo,1,0.9974170105639668
+collapsed,Logistic regression,238,Concessions,0,0.0008561795381342563
+collapsed,Logistic regression,238,Repression,0,0.009334616286439515
+collapsed,Logistic regression,238,Status quo,0,0.10524697042288184
+collapsed,Logistic regression,247,Concessions,0,0.05535865726214667
+collapsed,Logistic regression,247,Repression,1,0.39187310303342215
+collapsed,Logistic regression,247,Status quo,1,0.8894331074002935
+collapsed,Logistic regression,248,Concessions,1,0.4141691419778507
+collapsed,Logistic regression,248,Repression,1,0.8860254101267064
+collapsed,Logistic regression,248,Status quo,1,0.989800646349865
+collapsed,Logistic regression,249,Concessions,0,0.003372122798966263
+collapsed,Logistic regression,249,Repression,0,0.03587057455955554
+collapsed,Logistic regression,249,Status quo,1,0.31715026761520343
+collapsed,Logistic regression,252,Concessions,0,0.025852063591215998
+collapsed,Logistic regression,252,Repression,0,0.2258934698115117
+collapsed,Logistic regression,252,Status quo,1,0.7846145084273118
+collapsed,Logistic regression,256,Concessions,0,2.3008966108530117e-07
+collapsed,Logistic regression,256,Repression,0,2.5300479389185733e-06
+collapsed,Logistic regression,256,Status quo,0,3.158297785906995e-05
+collapsed,Logistic regression,260,Concessions,1,0.9122800394212669
+collapsed,Logistic regression,260,Repression,1,0.991331251407332
+collapsed,Logistic regression,260,Status quo,1,0.9993000023926463
+collapsed,Logistic regression,267,Concessions,0,0.07680616938100894
+collapsed,Logistic regression,267,Repression,1,0.47775781887320534
+collapsed,Logistic regression,267,Status quo,1,0.9194858435773137
+collapsed,Logistic regression,268,Concessions,0,4.731440636929014e-05
+collapsed,Logistic regression,268,Repression,0,0.0005200207678527855
+collapsed,Logistic regression,268,Status quo,0,0.0064531518177579445
+collapsed,Logistic regression,270,Concessions,1,0.9687637939441806
+collapsed,Logistic regression,270,Repression,1,0.9970762777098077
+collapsed,Logistic regression,270,Status quo,1,0.9997651617741404
+collapsed,Logistic regression,272,Concessions,0,1.025906999959408e-05
+collapsed,Logistic regression,272,Repression,0,0.00011279662454660673
+collapsed,Logistic regression,272,Status quo,0,0.0014062769826601986
+collapsed,Logistic regression,277,Concessions,0,3.5039978831474367e-07
+collapsed,Logistic regression,277,Repression,0,3.852964065809464e-06
+collapsed,Logistic regression,277,Status quo,0,4.809641285441522e-05
+collapsed,Logistic regression,284,Concessions,0,8.01369899366441e-06
+collapsed,Logistic regression,284,Repression,0,8.811115267952837e-05
+collapsed,Logistic regression,284,Status quo,0,0.0010988252180805201
+collapsed,Logistic regression,286,Concessions,0,1.691931623288332e-06
+collapsed,Logistic regression,286,Repression,0,1.8604076106319126e-05
+collapsed,Logistic regression,286,Status quo,0,0.00023219468693795971
+collapsed,Logistic regression,289,Concessions,0,0.10273421319287171
+collapsed,Logistic regression,289,Repression,1,0.5573267649550467
+collapsed,Logistic regression,289,Status quo,1,0.9401798678192829
+collapsed,XGBoost,2,Concessions,0,0.07634580880403519
+collapsed,XGBoost,2,Repression,1,0.3998010456562042
+collapsed,XGBoost,2,Status quo,1,0.5901278853416443
+collapsed,XGBoost,13,Concessions,0,0.018901055678725243
+collapsed,XGBoost,13,Repression,0,0.029983488842844963
+collapsed,XGBoost,13,Status quo,0,0.17385411262512207
+collapsed,XGBoost,15,Concessions,0,0.01301621925085783
+collapsed,XGBoost,15,Repression,0,0.0214984193444252
+collapsed,XGBoost,15,Status quo,0,0.07103043794631958
+collapsed,XGBoost,17,Concessions,0,0.02228143811225891
+collapsed,XGBoost,17,Repression,0,0.034739479422569275
+collapsed,XGBoost,17,Status quo,0,0.07926516979932785
+collapsed,XGBoost,18,Concessions,0,0.18473964929580688
+collapsed,XGBoost,18,Repression,1,0.3080425262451172
+collapsed,XGBoost,18,Status quo,1,0.47864359617233276
+collapsed,XGBoost,22,Concessions,1,0.8781120777130127
+collapsed,XGBoost,22,Repression,1,0.9598941206932068
+collapsed,XGBoost,22,Status quo,1,0.9838051199913025
+collapsed,XGBoost,23,Concessions,0,0.11066219955682755
+collapsed,XGBoost,23,Repression,0,0.12774814665317535
+collapsed,XGBoost,23,Status quo,1,0.3015729784965515
+collapsed,XGBoost,29,Concessions,0,0.025473592802882195
+collapsed,XGBoost,29,Repression,0,0.03556226193904877
+collapsed,XGBoost,29,Status quo,0,0.06933047622442245
+collapsed,XGBoost,31,Concessions,0,0.31830596923828125
+collapsed,XGBoost,31,Repression,1,0.6167099475860596
+collapsed,XGBoost,31,Status quo,1,0.8405165076255798
+collapsed,XGBoost,33,Concessions,0,0.15396422147750854
+collapsed,XGBoost,33,Repression,1,0.3448207676410675
+collapsed,XGBoost,33,Status quo,1,0.7160131335258484
+collapsed,XGBoost,37,Concessions,0,0.09268039464950562
+collapsed,XGBoost,37,Repression,0,0.5074025392532349
+collapsed,XGBoost,37,Status quo,0,0.6565284132957458
+collapsed,XGBoost,42,Concessions,0,0.056165970861911774
+collapsed,XGBoost,42,Repression,0,0.12249882519245148
+collapsed,XGBoost,42,Status quo,0,0.22482804954051971
+collapsed,XGBoost,46,Concessions,0,0.33251598477363586
+collapsed,XGBoost,46,Repression,1,0.779042661190033
+collapsed,XGBoost,46,Status quo,1,0.8816717863082886
+collapsed,XGBoost,48,Concessions,1,0.8210314512252808
+collapsed,XGBoost,48,Repression,1,0.8729425072669983
+collapsed,XGBoost,48,Status quo,1,0.955722451210022
+collapsed,XGBoost,49,Concessions,0,0.16968710720539093
+collapsed,XGBoost,49,Repression,0,0.40176573395729065
+collapsed,XGBoost,49,Status quo,0,0.6391152739524841
+collapsed,XGBoost,54,Concessions,0,0.03806573152542114
+collapsed,XGBoost,54,Repression,1,0.08398681879043579
+collapsed,XGBoost,54,Status quo,1,0.23380272090435028
+collapsed,XGBoost,56,Concessions,0,0.16544437408447266
+collapsed,XGBoost,56,Repression,1,0.6133537292480469
+collapsed,XGBoost,56,Status quo,1,0.7505620718002319
+collapsed,XGBoost,59,Concessions,0,0.006828978657722473
+collapsed,XGBoost,59,Repression,0,0.01355197187513113
+collapsed,XGBoost,59,Status quo,0,0.03244001418352127
+collapsed,XGBoost,62,Concessions,0,0.05123747140169144
+collapsed,XGBoost,62,Repression,0,0.06603354215621948
+collapsed,XGBoost,62,Status quo,1,0.1691443920135498
+collapsed,XGBoost,64,Concessions,0,0.0387330986559391
+collapsed,XGBoost,64,Repression,0,0.05994315445423126
+collapsed,XGBoost,64,Status quo,0,0.1601780503988266
+collapsed,XGBoost,73,Concessions,0,0.012622441165149212
+collapsed,XGBoost,73,Repression,0,0.014980415813624859
+collapsed,XGBoost,73,Status quo,0,0.034125860780477524
+collapsed,XGBoost,75,Concessions,0,0.06409221142530441
+collapsed,XGBoost,75,Repression,0,0.08923099935054779
+collapsed,XGBoost,75,Status quo,0,0.48809242248535156
+collapsed,XGBoost,76,Concessions,1,0.7966136932373047
+collapsed,XGBoost,76,Repression,1,0.9475386738777161
+collapsed,XGBoost,76,Status quo,1,0.9822991490364075
+collapsed,XGBoost,80,Concessions,0,0.01379571482539177
+collapsed,XGBoost,80,Repression,0,0.02115536667406559
+collapsed,XGBoost,80,Status quo,0,0.06132635846734047
+collapsed,XGBoost,84,Concessions,1,0.7175741195678711
+collapsed,XGBoost,84,Repression,1,0.9330344796180725
+collapsed,XGBoost,84,Status quo,1,0.9765393733978271
+collapsed,XGBoost,89,Concessions,0,0.24861004948616028
+collapsed,XGBoost,89,Repression,1,0.6682210564613342
+collapsed,XGBoost,89,Status quo,1,0.7777318358421326
+collapsed,XGBoost,90,Concessions,0,0.05696441978216171
+collapsed,XGBoost,90,Repression,0,0.31729528307914734
+collapsed,XGBoost,90,Status quo,0,0.27697330713272095
+collapsed,XGBoost,91,Concessions,0,0.0641639307141304
+collapsed,XGBoost,91,Repression,0,0.12088493257761002
+collapsed,XGBoost,91,Status quo,0,0.43303337693214417
+collapsed,XGBoost,93,Concessions,0,0.09306412190198898
+collapsed,XGBoost,93,Repression,0,0.13951468467712402
+collapsed,XGBoost,93,Status quo,1,0.6844989061355591
+collapsed,XGBoost,96,Concessions,0,0.0844116061925888
+collapsed,XGBoost,96,Repression,1,0.15346099436283112
+collapsed,XGBoost,96,Status quo,1,0.4907286763191223
+collapsed,XGBoost,104,Concessions,0,0.07727483659982681
+collapsed,XGBoost,104,Repression,0,0.24047158658504486
+collapsed,XGBoost,104,Status quo,1,0.46340513229370117
+collapsed,XGBoost,105,Concessions,1,0.7279573678970337
+collapsed,XGBoost,105,Repression,1,0.8981141448020935
+collapsed,XGBoost,105,Status quo,1,0.9701205492019653
+collapsed,XGBoost,110,Concessions,0,0.07616038620471954
+collapsed,XGBoost,110,Repression,1,0.4225274920463562
+collapsed,XGBoost,110,Status quo,1,0.39873310923576355
+collapsed,XGBoost,112,Concessions,0,0.10289457440376282
+collapsed,XGBoost,112,Repression,1,0.41091758012771606
+collapsed,XGBoost,112,Status quo,1,0.6834990978240967
+collapsed,XGBoost,115,Concessions,1,0.945459246635437
+collapsed,XGBoost,115,Repression,1,0.9692688584327698
+collapsed,XGBoost,115,Status quo,1,0.9925678968429565
+collapsed,XGBoost,116,Concessions,0,0.03501567244529724
+collapsed,XGBoost,116,Repression,0,0.0828307494521141
+collapsed,XGBoost,116,Status quo,0,0.2676520347595215
+collapsed,XGBoost,118,Concessions,0,0.11438287794589996
+collapsed,XGBoost,118,Repression,0,0.1295991986989975
+collapsed,XGBoost,118,Status quo,1,0.355855792760849
+collapsed,XGBoost,132,Concessions,0,0.00898171029984951
+collapsed,XGBoost,132,Repression,0,0.01831805519759655
+collapsed,XGBoost,132,Status quo,0,0.04211423546075821
+collapsed,XGBoost,133,Concessions,1,0.2664097845554352
+collapsed,XGBoost,133,Repression,1,0.7608311772346497
+collapsed,XGBoost,133,Status quo,1,0.8228110671043396
+collapsed,XGBoost,140,Concessions,0,0.0503583662211895
+collapsed,XGBoost,140,Repression,0,0.08988379687070847
+collapsed,XGBoost,140,Status quo,0,0.24275298416614532
+collapsed,XGBoost,143,Concessions,1,0.9518393874168396
+collapsed,XGBoost,143,Repression,1,0.9866278767585754
+collapsed,XGBoost,143,Status quo,1,0.9953725934028625
+collapsed,XGBoost,145,Concessions,0,0.031377218663692474
+collapsed,XGBoost,145,Repression,0,0.050244733691215515
+collapsed,XGBoost,145,Status quo,0,0.14724954962730408
+collapsed,XGBoost,148,Concessions,1,0.8133056163787842
+collapsed,XGBoost,148,Repression,1,0.9098170399665833
+collapsed,XGBoost,148,Status quo,1,0.9809191823005676
+collapsed,XGBoost,149,Concessions,0,0.014393303543329239
+collapsed,XGBoost,149,Repression,0,0.020041953772306442
+collapsed,XGBoost,149,Status quo,0,0.046250201761722565
+collapsed,XGBoost,154,Concessions,0,0.04417642578482628
+collapsed,XGBoost,154,Repression,0,0.12433594465255737
+collapsed,XGBoost,154,Status quo,1,0.37736058235168457
+collapsed,XGBoost,167,Concessions,1,0.9703541994094849
+collapsed,XGBoost,167,Repression,1,0.9797278046607971
+collapsed,XGBoost,167,Status quo,1,0.9938961863517761
+collapsed,XGBoost,174,Concessions,0,0.501743495464325
+collapsed,XGBoost,174,Repression,1,0.8648023009300232
+collapsed,XGBoost,174,Status quo,1,0.9100703597068787
+collapsed,XGBoost,181,Concessions,0,0.0557294562458992
+collapsed,XGBoost,181,Repression,0,0.07943467795848846
+collapsed,XGBoost,181,Status quo,1,0.17824088037014008
+collapsed,XGBoost,183,Concessions,0,0.010475460439920425
+collapsed,XGBoost,183,Repression,0,0.016420120373368263
+collapsed,XGBoost,183,Status quo,0,0.12189553678035736
+collapsed,XGBoost,187,Concessions,1,0.700036883354187
+collapsed,XGBoost,187,Repression,1,0.9464131593704224
+collapsed,XGBoost,187,Status quo,1,0.9798526763916016
+collapsed,XGBoost,192,Concessions,0,0.18394748866558075
+collapsed,XGBoost,192,Repression,1,0.7535178661346436
+collapsed,XGBoost,192,Status quo,1,0.8623628616333008
+collapsed,XGBoost,196,Concessions,0,0.01498604565858841
+collapsed,XGBoost,196,Repression,0,0.02290273830294609
+collapsed,XGBoost,196,Status quo,0,0.07180678099393845
+collapsed,XGBoost,217,Concessions,0,0.2259153127670288
+collapsed,XGBoost,217,Repression,1,0.2915946841239929
+collapsed,XGBoost,217,Status quo,1,0.8298858404159546
+collapsed,XGBoost,220,Concessions,0,0.03706546872854233
+collapsed,XGBoost,220,Repression,0,0.07239501923322678
+collapsed,XGBoost,220,Status quo,0,0.20491759479045868
+collapsed,XGBoost,226,Concessions,0,0.07753393799066544
+collapsed,XGBoost,226,Repression,0,0.13210000097751617
+collapsed,XGBoost,226,Status quo,0,0.42597317695617676
+collapsed,XGBoost,227,Concessions,1,0.8270068168640137
+collapsed,XGBoost,227,Repression,1,0.9273571968078613
+collapsed,XGBoost,227,Status quo,1,0.9779343008995056
+collapsed,XGBoost,230,Concessions,0,0.4025665521621704
+collapsed,XGBoost,230,Repression,1,0.3992268145084381
+collapsed,XGBoost,230,Status quo,1,0.652553379535675
+collapsed,XGBoost,235,Concessions,0,0.06529056280851364
+collapsed,XGBoost,235,Repression,0,0.12801769375801086
+collapsed,XGBoost,235,Status quo,0,0.16512258350849152
+collapsed,XGBoost,236,Concessions,0,0.007130412384867668
+collapsed,XGBoost,236,Repression,0,0.011805301532149315
+collapsed,XGBoost,236,Status quo,0,0.02891685999929905
+collapsed,XGBoost,237,Concessions,1,0.3416663110256195
+collapsed,XGBoost,237,Repression,1,0.5884731411933899
+collapsed,XGBoost,237,Status quo,1,0.8235936760902405
+collapsed,XGBoost,238,Concessions,0,0.0714728981256485
+collapsed,XGBoost,238,Repression,0,0.10019758343696594
+collapsed,XGBoost,238,Status quo,0,0.2857581079006195
+collapsed,XGBoost,247,Concessions,0,0.18350259959697723
+collapsed,XGBoost,247,Repression,1,0.38186267018318176
+collapsed,XGBoost,247,Status quo,1,0.6750086545944214
+collapsed,XGBoost,248,Concessions,1,0.32710689306259155
+collapsed,XGBoost,248,Repression,1,0.4052697420120239
+collapsed,XGBoost,248,Status quo,1,0.8322182297706604
+collapsed,XGBoost,249,Concessions,0,0.15017937123775482
+collapsed,XGBoost,249,Repression,0,0.1653958559036255
+collapsed,XGBoost,249,Status quo,1,0.6299554705619812
+collapsed,XGBoost,252,Concessions,0,0.28840166330337524
+collapsed,XGBoost,252,Repression,0,0.4855233430862427
+collapsed,XGBoost,252,Status quo,1,0.7666876316070557
+collapsed,XGBoost,256,Concessions,0,0.004704323131591082
+collapsed,XGBoost,256,Repression,0,0.007069191429764032
+collapsed,XGBoost,256,Status quo,0,0.014267501421272755
+collapsed,XGBoost,260,Concessions,1,0.2736409902572632
+collapsed,XGBoost,260,Repression,1,0.5139573216438293
+collapsed,XGBoost,260,Status quo,1,0.8281688094139099
+collapsed,XGBoost,267,Concessions,0,0.14242060482501984
+collapsed,XGBoost,267,Repression,1,0.6582486629486084
+collapsed,XGBoost,267,Status quo,1,0.7525322437286377
+collapsed,XGBoost,268,Concessions,0,0.02134840562939644
+collapsed,XGBoost,268,Repression,0,0.03635196015238762
+collapsed,XGBoost,268,Status quo,0,0.141792431473732
+collapsed,XGBoost,270,Concessions,1,0.6873654127120972
+collapsed,XGBoost,270,Repression,1,0.8584820032119751
+collapsed,XGBoost,270,Status quo,1,0.9039316773414612
+collapsed,XGBoost,272,Concessions,0,0.034656673669815063
+collapsed,XGBoost,272,Repression,0,0.05083814635872841
+collapsed,XGBoost,272,Status quo,0,0.20846503973007202
+collapsed,XGBoost,277,Concessions,0,0.012708921916782856
+collapsed,XGBoost,277,Repression,0,0.019464896991848946
+collapsed,XGBoost,277,Status quo,0,0.04547608271241188
+collapsed,XGBoost,284,Concessions,0,0.02219761162996292
+collapsed,XGBoost,284,Repression,0,0.033906761556863785
+collapsed,XGBoost,284,Status quo,0,0.1039799228310585
+collapsed,XGBoost,286,Concessions,0,0.0065298667177557945
+collapsed,XGBoost,286,Repression,0,0.010630181059241295
+collapsed,XGBoost,286,Status quo,0,0.02905387617647648
+collapsed,XGBoost,289,Concessions,0,0.22393421828746796
+collapsed,XGBoost,289,Repression,1,0.45188602805137634
+collapsed,XGBoost,289,Status quo,1,0.5193294286727905

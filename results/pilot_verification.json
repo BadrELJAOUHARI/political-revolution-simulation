@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "matched_configurations": 3,
+  "pilot_runs": 9,
+  "checks": [
+    "population dimensions and bounds",
+    "weights and seed reproducibility",
+    "known graph and synchronous update",
+    "policy dose and day-0 through day-7 matching",
+    "event thresholds and streaks",
+    "trajectory-state agreement"
+  ]
+}

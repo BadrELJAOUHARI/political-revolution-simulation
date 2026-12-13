@@ -1,0 +1,91 @@
+day,policy,population,measure,runs,exact_zero,exact_one,near_zero,near_one,persistent_zero,persistent_one,persistent_near_zero,persistent_near_one,mean_absolute_daily_change
+30,Concessions,All runs,protest,300,0,0,0,0,0,0,0,0,0.012487241379310347
+30,Concessions,All runs,stability,300,26,0,27,0,0,0,0,0,0.0073480260030818565
+30,Concessions,All runs,cohesion,300,17,0,17,0,0,0,0,0,0.005520047709849189
+30,Concessions,No breakdown yet,protest,259,0,0,0,0,0,0,0,0,0.010063107442417788
+30,Concessions,No breakdown yet,stability,259,0,0,0,0,0,0,0,0,0.005186393780047536
+30,Concessions,No breakdown yet,cohesion,259,0,0,0,0,0,0,0,0,0.0033297993770871176
+30,Repression,All runs,protest,300,0,0,0,0,0,0,0,0,0.01258471264367816
+30,Repression,All runs,stability,300,29,0,31,0,0,0,0,0,0.009449162435547675
+30,Repression,All runs,cohesion,300,19,0,22,0,0,0,0,0,0.006160362170825212
+30,Repression,No breakdown yet,protest,258,0,0,0,0,0,0,0,0,0.010053194333066024
+30,Repression,No breakdown yet,stability,258,0,0,0,0,0,0,0,0,0.007438700456948875
+30,Repression,No breakdown yet,cohesion,258,0,0,0,0,0,0,0,0,0.003937204730298689
+30,Status quo,All runs,protest,300,0,0,0,0,0,0,0,0,0.012949885057471267
+30,Status quo,All runs,stability,300,39,0,39,0,0,0,0,0,0.00976488592420758
+30,Status quo,All runs,cohesion,300,32,0,33,0,0,0,0,0,0.007385793967900812
+30,Status quo,No breakdown yet,protest,241,0,0,0,0,0,0,0,0,0.009752754328230077
+30,Status quo,No breakdown yet,stability,241,0,0,0,0,0,0,0,0,0.006977920716783336
+30,Status quo,No breakdown yet,cohesion,241,0,0,0,0,0,0,0,0,0.004379028669408337
+60,Concessions,All runs,protest,300,0,0,0,0,0,0,0,0,0.007905632183908046
+60,Concessions,All runs,stability,300,38,0,39,0,27,0,27,0,0.0016082696038663968
+60,Concessions,All runs,cohesion,300,33,0,33,0,18,0,18,0,0.0011966684778311981
+60,Concessions,No breakdown yet,protest,248,0,0,0,0,0,0,0,0,0.00759051724137931
+60,Concessions,No breakdown yet,stability,248,0,0,0,0,0,0,0,0,0.0015240218993226395
+60,Concessions,No breakdown yet,cohesion,248,0,0,0,0,0,0,0,0,0.001052960297048024
+60,Repression,All runs,protest,300,0,0,0,0,0,0,0,0,0.007837701149425287
+60,Repression,All runs,stability,300,42,0,43,0,32,0,32,0,0.0027912766060141764
+60,Repression,All runs,cohesion,300,33,0,33,0,24,0,25,0,0.0015382516547728237
+60,Repression,No breakdown yet,protest,230,0,0,0,0,0,0,0,0,0.0073064467766116945
+60,Repression,No breakdown yet,stability,230,0,0,0,0,0,0,0,0,0.0028528461856432747
+60,Repression,No breakdown yet,cohesion,230,0,0,0,0,0,0,0,0,0.0014280239658406842
+60,Status quo,All runs,protest,300,0,0,0,1,0,0,0,0,0.008837701149425288
+60,Status quo,All runs,stability,300,65,0,66,0,39,0,39,0,0.002964226709141404
+60,Status quo,All runs,cohesion,300,55,0,55,0,33,0,34,0,0.002238262148484367
+60,Status quo,No breakdown yet,protest,192,0,0,0,0,0,0,0,0,0.008500179597701149
+60,Status quo,No breakdown yet,stability,192,0,0,0,0,0,0,0,0,0.0024587684590498724
+60,Status quo,No breakdown yet,cohesion,192,0,0,0,0,0,0,0,0,0.0016081292709039267
+90,Concessions,All runs,protest,300,0,0,1,0,0,0,0,0,0.007848390804597701
+90,Concessions,All runs,stability,300,41,0,41,0,39,0,39,0,0.0006681424430207123
+90,Concessions,All runs,cohesion,300,36,0,36,0,33,0,33,0,0.0005285189151038043
+90,Concessions,No breakdown yet,protest,244,0,0,1,0,0,0,0,0,0.0074632560768795935
+90,Concessions,No breakdown yet,stability,244,0,0,0,0,0,0,0,0,0.0006949654924175242
+90,Concessions,No breakdown yet,cohesion,244,0,0,0,0,0,0,0,0,0.0005330049874078084
+90,Repression,All runs,protest,300,0,0,1,0,0,0,0,0,0.007803908045977012
+90,Repression,All runs,stability,300,49,0,51,0,42,0,43,0,0.0011171409353985247
+90,Repression,All runs,cohesion,300,36,0,37,0,33,0,34,0,0.0006929292813555696
+90,Repression,No breakdown yet,protest,213,0,0,1,0,0,0,0,0,0.007151206087097297
+90,Repression,No breakdown yet,stability,213,0,0,0,0,0,0,0,0,0.0011394651810129005
+90,Repression,No breakdown yet,cohesion,213,0,0,0,0,0,0,0,0,0.0006637187318705879
+90,Status quo,All runs,protest,300,0,0,0,0,0,0,0,0,0.008785632183908045
+90,Status quo,All runs,stability,300,80,0,84,0,66,0,69,0,0.0010779001298208842
+90,Status quo,All runs,cohesion,300,62,0,63,0,55,0,56,0,0.0008877804739263523
+90,Status quo,No breakdown yet,protest,175,0,0,0,0,0,0,0,0,0.008311724137931034
+90,Status quo,No breakdown yet,stability,175,0,0,0,0,0,0,0,0,0.0010293477924697215
+90,Status quo,No breakdown yet,cohesion,175,0,0,0,0,0,0,0,0,0.0007153188151395923
+180,Concessions,All runs,protest,300,0,0,0,0,0,0,0,0,0.007884252873563218
+180,Concessions,All runs,stability,300,41,0,42,0,41,0,42,0,0.00023512918996133542
+180,Concessions,All runs,cohesion,300,36,0,36,0,36,0,36,0,0.0002579898277836282
+180,Concessions,No breakdown yet,protest,242,0,0,0,0,0,0,0,0,0.007539897406668567
+180,Concessions,No breakdown yet,stability,242,0,0,0,0,0,0,0,0,0.0002581427915445975
+180,Concessions,No breakdown yet,cohesion,242,0,0,0,0,0,0,0,0,0.0002667036797327921
+180,Repression,All runs,protest,300,0,0,0,0,0,0,0,0,0.00776367816091954
+180,Repression,All runs,stability,300,61,0,68,0,56,0,65,0,0.00021031058987961083
+180,Repression,All runs,cohesion,300,36,0,38,0,35,0,36,0,0.0002486175093423968
+180,Repression,No breakdown yet,protest,201,0,0,0,0,0,0,0,0,0.007253388231257506
+180,Repression,No breakdown yet,stability,201,0,0,0,0,0,0,0,0,0.00024896008135154155
+180,Repression,No breakdown yet,cohesion,201,0,0,0,0,0,0,0,0,0.00025023560154409944
+180,Status quo,All runs,protest,300,0,0,0,0,0,0,0,0,0.00876080459770115
+180,Status quo,All runs,stability,300,96,0,97,0,91,0,97,0,0.00022825712273114642
+180,Status quo,All runs,cohesion,300,72,0,74,0,68,0,73,0,0.0002747469771724548
+180,Status quo,No breakdown yet,protest,158,0,0,0,0,0,0,0,0,0.00819620253164557
+180,Status quo,No breakdown yet,stability,158,0,0,0,0,0,0,0,0,0.00029345883126741614
+180,Status quo,No breakdown yet,cohesion,158,0,0,0,0,0,0,0,0,0.00030022090300121246
+365,Concessions,All runs,protest,300,0,0,0,0,0,0,0,0,0.007882528735632183
+365,Concessions,All runs,stability,300,41,0,43,0,40,0,43,0,0.0002208833043084843
+365,Concessions,All runs,cohesion,300,36,0,36,0,35,0,36,0,0.0002432258521965454
+365,Concessions,No breakdown yet,protest,240,0,0,0,0,0,0,0,0,0.007537068965517241
+365,Concessions,No breakdown yet,stability,240,0,0,0,0,0,0,0,0,0.00024231145469317752
+365,Concessions,No breakdown yet,cohesion,240,0,0,0,0,0,0,0,0,0.0002552543985413014
+365,Repression,All runs,protest,300,0,0,0,0,0,0,0,0,0.007743218390804599
+365,Repression,All runs,stability,300,61,0,68,0,58,0,68,0,0.0001894714067271025
+365,Repression,All runs,cohesion,300,36,0,37,0,35,0,36,0,0.00023865088491996123
+365,Repression,No breakdown yet,protest,196,0,0,0,0,0,0,0,0,0.007196164672765658
+365,Repression,No breakdown yet,stability,196,0,0,0,0,0,0,0,0,0.00022236137420275897
+365,Repression,No breakdown yet,cohesion,196,0,0,0,0,0,0,0,0,0.00023443257652702105
+365,Status quo,All runs,protest,300,0,0,0,0,0,0,0,0,0.008715402298850575
+365,Status quo,All runs,stability,300,95,0,97,0,90,0,97,0,0.00021039172018770452
+365,Status quo,All runs,cohesion,300,70,0,73,0,68,0,73,0,0.00025946047195545495
+365,Status quo,No breakdown yet,protest,152,0,0,0,0,0,0,0,0,0.008118874773139747
+365,Status quo,No breakdown yet,stability,152,0,0,0,0,0,0,0,0,0.00026727444992296
+365,Status quo,No breakdown yet,cohesion,152,0,0,0,0,0,0,0,0,0.00028157407563857216

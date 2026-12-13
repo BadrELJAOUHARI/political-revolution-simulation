@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "main_runs": 900,
+  "horizon": 365,
+  "trajectory_rows": 329400,
+  "checks": [
+    "all event days recomputed",
+    "matched states before policy",
+    "counts and endpoints",
+    "holdout and prediction rows",
+    "full playback arrays and JSON",
+    "figures and offline HTML",
+    "Streamlit six views, matched panel, slider, restart, play and pause callbacks"
+  ]
+}

@@ -1,0 +1,45 @@
+outcome,model,feature_family,mean_brier_increase,repeat_sd
+mobilized,Logistic regression,Economic pressure,0.10531683714139727,0.020535032145522138
+mobilized,Logistic regression,Freedom restrictions,0.06443159229285664,0.014914243217355015
+mobilized,Logistic regression,Perceived corruption,0.048908632466668545,0.011530583148137137
+mobilized,Logistic regression,Institutional trust,0.035904093736714666,0.013249604198807307
+mobilized,Logistic regression,Fear,0.15329514627488527,0.02977694390274701
+mobilized,Logistic regression,Grievance weights,0.00160168293482168,0.0013501310578187564
+mobilized,Logistic regression,Initial institutions,-6.307860172800883e-05,0.0012519857908350515
+mobilized,Logistic regression,Initial protest,0.0005373922788195236,0.000416013018759273
+mobilized,Logistic regression,Network,-0.00021220452918360751,0.0002208808301795587
+mobilized,Logistic regression,Social influence,0.12467151764800244,0.027577324713833343
+mobilized,Logistic regression,Assigned policy,0.017069888818417357,0.005201692944736498
+mobilized,XGBoost,Economic pressure,0.04889334738254547,0.01441325850877445
+mobilized,XGBoost,Freedom restrictions,0.02951079389701287,0.011648462140246143
+mobilized,XGBoost,Perceived corruption,0.006835005556543668,0.005673549361893432
+mobilized,XGBoost,Institutional trust,0.013099956326186657,0.0038712835780796207
+mobilized,XGBoost,Fear,0.09656851987044017,0.02351723975489814
+mobilized,XGBoost,Grievance weights,-0.00032295752316713333,0.001152920289262861
+mobilized,XGBoost,Initial institutions,-0.0004987384503086408,0.0005728625742029852
+mobilized,XGBoost,Initial protest,0.0011896220967173576,0.00046618410485878997
+mobilized,XGBoost,Network,0.000460616002480189,0.0003773593471948362
+mobilized,XGBoost,Social influence,0.07509339538713296,0.012009287360513878
+mobilized,XGBoost,Assigned policy,0.009607049015661081,0.0030813129663670165
+collapsed,Logistic regression,Economic pressure,0.07679295524239509,0.014427740233638558
+collapsed,Logistic regression,Freedom restrictions,0.0306514144059444,0.008492892579754717
+collapsed,Logistic regression,Perceived corruption,0.044344919211166955,0.00683052181628302
+collapsed,Logistic regression,Institutional trust,0.17527697006181353,0.015718654148514543
+collapsed,Logistic regression,Fear,0.14769205925949772,0.028555318280500043
+collapsed,Logistic regression,Grievance weights,-0.002036045185490358,0.0020423457182916827
+collapsed,Logistic regression,Initial institutions,-3.3273485574652e-05,0.000125840352694574
+collapsed,Logistic regression,Initial protest,0.00010797981299225969,0.0004290791169509754
+collapsed,Logistic regression,Network,0.004599184305699636,0.002031930104536387
+collapsed,Logistic regression,Social influence,0.04553992354178863,0.01216822089990108
+collapsed,Logistic regression,Assigned policy,0.0892291882599641,0.014643735343867467
+collapsed,XGBoost,Economic pressure,0.03437218566735586,0.0060538522659839035
+collapsed,XGBoost,Freedom restrictions,0.015904316678643227,0.0033734112982739374
+collapsed,XGBoost,Perceived corruption,0.007071608677506447,0.002112829692894004
+collapsed,XGBoost,Institutional trust,0.10666827484965324,0.01733136158244096
+collapsed,XGBoost,Fear,0.08603532860676448,0.010778735480699714
+collapsed,XGBoost,Grievance weights,0.00020245214303334555,0.0011878186294761986
+collapsed,XGBoost,Initial institutions,0.00020641895631949106,0.0008352013896807697
+collapsed,XGBoost,Initial protest,-0.00045316293835639954,0.0003146447879329904
+collapsed,XGBoost,Network,8.687314887841542e-05,0.00015931212064515855
+collapsed,XGBoost,Social influence,0.013675998896360397,0.006296322470241678
+collapsed,XGBoost,Assigned policy,0.054910355557998024,0.008247333242318286
